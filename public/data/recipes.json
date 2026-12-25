@@ -4630,6 +4630,565 @@
         "9-11m": "Tiras cortas o dados sin piel.",
         "12m+": "Tiras blandas."
       }
+    },
+    {
+      "id": "cen-bolitas-brocoli-pollo-patata",
+      "title": "Bolitas de brócoli, pollo y patata",
+      "shortTitle": "Bolitas pollo/brócoli",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "cocida"
+        },
+        {
+          "name": "brócoli",
+          "amount": 80,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocido al vapor"
+        },
+        {
+          "name": "pollo picado",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "cocido"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer la patata y el brócoli al vapor hasta que estén muy blandos.",
+        "Cocinar el pollo picado en sartén tapada hasta que esté 100 % hecho.",
+        "Chafar todo con AOVE, formar bolitas aplastadas o bastones y dorar 1-2 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Dar forma de croqueta alargada de 5-7 cm.",
+        "9-11m": "Bolitas pequeñas ligeramente aplastadas.",
+        "12m+": "Bolitas enteras blandas."
+      },
+      "safetyNotes": [
+        "Adaptada sin sal de Recetas para mi bebé. Cocinar el pollo al 100 %."
+      ]
+    },
+    {
+      "id": "cen-tortitas-patata-calabacin",
+      "title": "Tortitas de patata y calabacín",
+      "shortTitle": "Tortitas patata/calabacín",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña rallada y escurrida"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Rallar fino la patata y el calabacín pelado, y escurrir muy bien el exceso de agua.",
+        "Mezclar con el huevo, la harina de avena y un hilo de AOVE.",
+        "Cuajar cucharadas planas en sartén tapada a fuego medio-bajo 3-4 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas de 2 cm.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Tortitas enteras."
+      },
+      "safetyNotes": [
+        "Adaptada sin sal ni queso de Recetas para mi bebé. Comprobar que la patata queda tierna."
+      ]
+    },
+    {
+      "id": "cen-croquetas-calabaza-brocoli",
+      "title": "Croquetas de calabaza y brócoli (sin lácteos)",
+      "shortTitle": "Croquetas calabaza/brócoli",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo",
+        "gluten"
+      ],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "calabaza",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida y chafada"
+        },
+        {
+          "name": "brócoli",
+          "amount": 70,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocido y picado fino"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "pan rallado integral sin sal",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer calabaza y brócoli al vapor y escurrir muy bien.",
+        "Mezclar con el huevo y pan rallado hasta poder dar forma de croqueta.",
+        "Dorar 2 min por lado en sartén tapada con unas gotas de AOVE (o en freidora de aire/horno)."
+      ],
+      "cutsByStage": {
+        "6-8m": "Croquetas alargadas de 5-7 cm.",
+        "9-11m": "Croquetitas pequeñas o partidas por la mitad.",
+        "12m+": "Croquetas enteras."
+      },
+      "safetyNotes": [
+        "Versión sin lácteos ni sal inspirada en Recetas para mi bebé."
+      ]
+    },
+    {
+      "id": "cen-tortitas-coliflor",
+      "title": "Tortitas suaves de coliflor",
+      "shortTitle": "Tortitas de coliflor",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 14,
+      "ingredients": [
+        {
+          "name": "coliflor",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida al vapor y chafada"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer la coliflor al vapor hasta que se deshaga y escurrir bien.",
+        "Chafar con huevo, harina de avena y pizca de ajo en polvo.",
+        "Cuajar cucharadas en sartén tapada 2-3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trozos blandos.",
+        "12m+": "Tortitas enteras."
+      }
+    },
+    {
+      "id": "cen-hamburguesas-merluza-calabacin",
+      "title": "Hamburguesas tiernas de merluza y calabacín",
+      "shortTitle": "Hamburguesas de merluza",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "pescado"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "merluza fresca",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo sin espinas"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "perejil fresco",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Picar fino el lomo de merluza revisando con los dedos que no haya ninguna espina.",
+        "Mezclar con el calabacín rallado muy escurrido, harina de avena, perejil y AOVE.",
+        "Formar mini-hamburguesas planas y cocinar en sartén tapada 3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana entera o en bastones.",
+        "9-11m": "Media hamburguesa o en tiras blandas.",
+        "12m+": "Hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Revisar 0 espinas meticulosamente."
+      ]
+    },
+    {
+      "id": "cen-nuggets-arroz-pescado",
+      "title": "Nuggets blandos de arroz y pescado blanco",
+      "shortTitle": "Nuggets arroz/pescado",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "pescado",
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 22,
+      "ingredients": [
+        {
+          "name": "arroz redondo",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "panaderia_cereales",
+          "note": "muy cocido"
+        },
+        {
+          "name": "merluza fresca",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "perejil fresco",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer el arroz redondo hasta que quede pegajoso y cocinar la merluza al vapor 4 min.",
+        "Revisar 0 espinas, desmigar y mezclar con el arroz, el huevo batido y perejil.",
+        "Formar nuggets planos y dorar en sartén tapada 2-3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato nugget alargado de 5 cm.",
+        "9-11m": "Partidos por la mitad.",
+        "12m+": "Nuggets enteros."
+      },
+      "safetyNotes": [
+        "Revisar 0 espinas antes de mezclar."
+      ]
+    },
+    {
+      "id": "mer-palitos-patata-zanahoria",
+      "title": "Palitos asados de patata y zanahoria",
+      "shortTitle": "Palitos patata/zanahoria",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 12,
+      "ingredients": [
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cortar patata y zanahoria en bastones gruesos.",
+        "Cocinar al vapor o microondas tapados con 1 cda de agua, AOVE y orégano hasta que se deshagan al apretar con los dedos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos muy tiernos.",
+        "9-11m": "Bastones cortos o trozos blandos.",
+        "12m+": "Bastones templados."
+      }
+    },
+    {
+      "id": "com-lasana-calabacin-pollo",
+      "title": "Mini lasaña de calabacín y pollo (sin lácteos)",
+      "shortTitle": "Lasaña calabacín/pollo",
+      "category": "lunch",
+      "cleanliness": "medium",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 25,
+      "ingredients": [
+        {
+          "name": "calabacín",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "en láminas finas"
+        },
+        {
+          "name": "pollo picado",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pochar el pollo picado con el tomate pelado rallado, orégano y AOVE hasta que esté 100 % hecho.",
+        "En una fuente pequeña apta para horno, alternar láminas finas de calabacín y el relleno de pollo.",
+        "Hornear tapado 15-20 min a 180 °C hasta que el calabacín quede muy tierno."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras firmes o desmenuzar para precuchara.",
+        "9-11m": "Cuadraditos blandos fáciles de pinzar.",
+        "12m+": "Porción pequeña con tenedor."
+      },
+      "safetyNotes": [
+        "Adaptada sin bechamel ni queso gratinado para mantener sin lácteos."
+      ]
+    },
+    {
+      "id": "cen-tortitas-quinoa-verduras",
+      "title": "Tortitas de quinoa y verduras",
+      "shortTitle": "Tortitas de quinoa",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "quinoa",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales",
+          "note": "muy lavada y cocida"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada muy fina"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Lavar muy bien la quinoa bajo el grifo y cocer 15 min hasta que quede blanda.",
+        "Mezclar con zanahoria rallada fina, huevo y harina de avena.",
+        "Cuajar cucharadas en sartén tapada 3 min por lado hasta dorar."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Tortitas enteras."
+      },
+      "safetyNotes": [
+        "Lavar siempre la quinoa antes de cocer para retirar las saponinas."
+      ]
     }
   ]
 }
