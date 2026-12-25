@@ -1,0 +1,209 @@
+{
+  "weekId": "2026-W51",
+  "title": "Semana 51 · Desde 21 dic",
+  "startDate": "2026-12-21",
+  "stage": "9-11m",
+  "dairyFree": true,
+  "toleratedAllergens": [
+    "huevo",
+    "gluten",
+    "sesamo",
+    "pescado",
+    "soja",
+    "frutos_secos"
+  ],
+  "days": {
+    "lunes": {
+      "breakfast": {
+        "recipeId": "des-pan-crema-almendra",
+        "sideIds": [
+          "side-frambuesas-aplastadas"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-platano-crema-almendra",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-bastones-pollo-calabacin",
+        "sideIds": [
+          "side-brocoli-vapor"
+        ],
+        "batchGroup": "1",
+        "batchPart": "A",
+        "batchMultiplier": 1,
+        "note": "Cocinar Lote 1A"
+      }
+    },
+    "martes": {
+      "breakfast": {
+        "recipeId": "des-tortitas-avena-platano",
+        "sideIds": [
+          "side-platano-daditos"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-aguacate-avena",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-albondigas-pavo-manzana",
+        "sideIds": [
+          "side-coliflor-vapor"
+        ],
+        "batchGroup": "2",
+        "batchPart": "A",
+        "batchMultiplier": 1,
+        "note": "Cocinar Lote 2A"
+      }
+    },
+    "miercoles": {
+      "breakfast": {
+        "recipeId": "des-torrija-blw",
+        "sideIds": [
+          "side-naranja-pelada"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-pan-hummus-tomate",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-bastones-pollo-calabacin",
+        "sideIds": [
+          "side-judias-verdes"
+        ],
+        "batchGroup": "1",
+        "batchPart": "B",
+        "note": "Recalentar Lote 1B"
+      }
+    },
+    "jueves": {
+      "breakfast": {
+        "recipeId": "des-pan-aguacate-tahini",
+        "sideIds": [
+          "side-mango-daditos"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-mango-frambuesas",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-albondigas-pavo-manzana",
+        "sideIds": [
+          "side-brocoli-vapor"
+        ],
+        "batchGroup": "2",
+        "batchPart": "B",
+        "note": "Recalentar Lote 2B"
+      }
+    },
+    "viernes": {
+      "breakfast": {
+        "recipeId": "des-tortitas-calabaza-espelta",
+        "sideIds": [
+          "side-kiwi-maduro"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-boniato-avena",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-bastones-pollo-boniato",
+        "sideIds": [
+          "side-coliflor-vapor"
+        ],
+        "batchGroup": "3",
+        "batchPart": "A",
+        "batchMultiplier": 1,
+        "note": "Cocinar Lote 3A"
+      }
+    },
+    "sabado": {
+      "breakfast": {
+        "recipeId": "des-panecillos-avena",
+        "sideIds": [
+          "side-frambuesas-aplastadas"
+        ]
+      },
+      "lunch": {
+        "recipeId": "com-guiso-pollo-arroz",
+        "sideIds": [
+          "side-mandarina-pelada"
+        ]
+      },
+      "snack": {
+        "recipeId": "mer-pera-madura-canela",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-tortitas-garbanzo-zanahoria",
+        "sideIds": [
+          "side-pan-tomate-aove"
+        ],
+        "note": "Cena exprés"
+      }
+    },
+    "domingo": {
+      "breakfast": {
+        "recipeId": "des-porridge-avena",
+        "sideIds": [
+          "side-naranja-pelada"
+        ]
+      },
+      "lunch": {
+        "recipeId": "com-lentejas-pardinas-comino",
+        "sideIds": [
+          "side-mango-daditos"
+        ]
+      },
+      "snack": {
+        "recipeId": "mer-manzana-microondas",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-bastones-pollo-boniato",
+        "sideIds": [
+          "side-judias-verdes"
+        ],
+        "batchGroup": "3",
+        "batchPart": "B",
+        "note": "Recalentar Lote 3B"
+      }
+    }
+  },
+  "generatedBy": "agent",
+  "notes": "Generado automáticamente respetando cenas limpias, lotes alternos y sin comidas L-V (guardería)."
+}
