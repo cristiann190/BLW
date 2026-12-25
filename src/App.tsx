@@ -66,10 +66,11 @@ export default function App() {
   useEffect(() => {
     async function load() {
       try {
+        const bust = Date.now();
         const [recipesRes, currentMenuRes, indexRes] = await Promise.all([
-          fetch('/data/recipes.json'),
-          fetch('/data/current-menu.json'),
-          fetch('/data/menus/index.json'),
+          fetch(`/data/recipes.json?v=${bust}`, { cache: 'no-store' }),
+          fetch(`/data/current-menu.json?v=${bust}`, { cache: 'no-store' }),
+          fetch(`/data/menus/index.json?v=${bust}`, { cache: 'no-store' }),
         ]);
         if (!recipesRes.ok || !currentMenuRes.ok) {
           throw new Error('No se pudieron cargar los datos del menú.');
@@ -130,7 +131,7 @@ export default function App() {
       localStorage.removeItem(STORAGE_DRAFT_KEY);
       return;
     }
-    const res = await fetch(`/data/menus/${file}`);
+    const res = await fetch(`/data/menus/${file}?v=${Date.now()}`, { cache: 'no-store' });
     if (res.ok) {
       const archived = (await res.json()) as WeeklyMenu;
       setMenu(archived);
