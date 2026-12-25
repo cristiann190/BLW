@@ -5189,6 +5189,1164 @@
       "safetyNotes": [
         "Lavar siempre la quinoa antes de cocer para retirar las saponinas."
       ]
+    },
+    {
+      "id": "des-tortitas-harina-almendra",
+      "title": "Tortitas de harina de almendras (sin gluten ni azúcar)",
+      "shortTitle": "Tortitas de almendra",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo",
+        "frutos_secos"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "name": "almendra molida",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "despensa"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro chafado"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar la almendra molida, el huevo, el plátano chafado y la canela.",
+        "Cuajar cucharadas pequeñas en sartén tapada a fuego bajo 2-3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trocitos blandos.",
+        "12m+": "Tortitas enteras."
+      }
+    },
+    {
+      "id": "des-galletas-avena-manzana",
+      "title": "Galletas blandas de avena y manzana sin azúcar",
+      "shortTitle": "Galletas avena/manzana",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "manzana",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada, cocida o rallada fina"
+        },
+        {
+          "name": "copos de avena suaves",
+          "amount": 5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer 3 min la manzana al microondas y chafar hasta hacer compota casera.",
+        "Mezclar con copos de avena suaves, AOVE y canela; formar galletas planas.",
+        "Hornear 14 min a 180 °C manteniendo textura blanda."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato barrita alargada blanda.",
+        "9-11m": "Galleta pequeña entera o partida.",
+        "12m+": "Galleta entera."
+      }
+    },
+    {
+      "id": "des-galletas-cacahuete-avena",
+      "title": "Galletas blandas de crema de cacahuete y avena",
+      "shortTitle": "Galletas de cacahuete",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "frutos_secos"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "copos de avena suaves",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "crema de almendra o cacahuete 100%",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "despensa",
+          "note": "sin sal ni azúcar"
+        }
+      ],
+      "steps": [
+        "Chafar el plátano maduro e integrar con la crema de cacahuete y la avena.",
+        "Formar galletas planas blandas y hornear 12-14 min a 180 °C."
+      ],
+      "cutsByStage": {
+        "6-8m": "Barritas alargadas blandas.",
+        "9-11m": "Partidas en trozos blandos o entera si es pequeña.",
+        "12m+": "Galleta entera."
+      }
+    },
+    {
+      "id": "des-bizcocho-avena-platano",
+      "title": "Bizcocho jugoso de avena y plátano sin azúcar",
+      "shortTitle": "Bizcocho de plátano",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 30,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 2,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduros"
+        },
+        {
+          "name": "huevo",
+          "amount": 2,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 8,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Triturar plátanos, huevos y AOVE; añadir harina de avena y canela.",
+        "Verter en molde pequeño y hornear 22-25 min a 180 °C hasta que salga el palillo limpio.",
+        "Dejar templar, cortar en rebanadas y congelar las sobrantes."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos de 5-7 cm.",
+        "9-11m": "Daditos blandos o tiras cortas.",
+        "12m+": "Rebanada pequeña."
+      }
+    },
+    {
+      "id": "des-bizcocho-calabaza-espelta",
+      "title": "Bizcocho tierno de calabaza sin azúcar ni lácteos",
+      "shortTitle": "Bizcocho de calabaza",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo",
+        "gluten"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 32,
+      "ingredients": [
+        {
+          "name": "calabaza",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida y triturada"
+        },
+        {
+          "name": "huevo",
+          "amount": 2,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de espelta",
+          "amount": 8,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "vainilla natural sin alcohol",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Batir el puré de calabaza con huevos, AOVE y vainilla.",
+        "Incorporar la harina de espelta y hornear 25 min a 180 °C.",
+        "Porcionar en bastones y congelar por separado si se hace lote grande."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos.",
+        "9-11m": "Tiras cortas o dados.",
+        "12m+": "Porción pequeña."
+      }
+    },
+    {
+      "id": "des-gofres-avena-platano",
+      "title": "Gofres blandos de avena y plátano sin azúcar",
+      "shortTitle": "Gofres de plátano",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 12,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Triturar plátano, huevo, harina de avena y un chorrito de agua.",
+        "Cocinar en gofrera (o sartén antiadherente) hasta cuajar por completo y dejar blanditos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trozos blandos.",
+        "12m+": "Gofre pequeño entero o por la mitad."
+      }
+    },
+    {
+      "id": "des-muffins-platano-arandanos",
+      "title": "Mini-muffins de plátano y arándanos aplastados",
+      "shortTitle": "Muffins de arándanos",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 22,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "arándanos",
+          "amount": 15,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "aplastados"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Aplastar bien los arándanos para romper su forma redonda.",
+        "Mezclar plátano chafado, huevo, AOVE y harina de avena; añadir los arándanos aplastados.",
+        "Hornear en mini-moldes 14-16 min a 180 °C."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortado por la mitad longitudinal.",
+        "9-11m": "Trozos blandos pequeños.",
+        "12m+": "Mini-muffin entero."
+      },
+      "safetyNotes": [
+        "Aplastar siempre los arándanos antes de hornear."
+      ]
+    },
+    {
+      "id": "mer-bolitas-avena-naranja",
+      "title": "Bolitas blanditas de avena y naranja",
+      "shortTitle": "Bolitas avena/naranja",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 8,
+      "ingredients": [
+        {
+          "name": "copos de avena suaves",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "naranja",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "zumo natural"
+        },
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro chafado"
+        }
+      ],
+      "steps": [
+        "Exprimir media naranja y mezclar con el plátano chafado y la avena suave.",
+        "Reposar 5 min hasta espesar y formar bolitas o bastoncitos blandos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato bastón blando.",
+        "9-11m": "Bolitas blandas ligeramente aplastadas.",
+        "12m+": "Bolitas enteras."
+      }
+    },
+    {
+      "id": "mer-gofres-manzana",
+      "title": "Gofres / tortitas blandas de manzana sin azúcar",
+      "shortTitle": "Gofres de manzana",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 12,
+      "ingredients": [
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar la manzana rallada con el huevo, la harina de avena y la canela.",
+        "Cocinar en gofrera o sartén tapada hasta que queden bien cuajados y tiernos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trocitos.",
+        "12m+": "Entero o en cuartos."
+      }
+    },
+    {
+      "id": "cen-hamburguesas-ternera-manzana",
+      "title": "Hamburguesas tiernas de ternera y manzana",
+      "shortTitle": "Hamburguesa ternera/manzana",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 16,
+      "ingredients": [
+        {
+          "name": "aguja de ternera picada",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "tomillo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar la carne picada con la manzana rallada fina y tomillo.",
+        "Formar mini-hamburguesas planas y cocinar en sartén tapada 3-4 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana partida en bastones.",
+        "9-11m": "Tiras cortas o media hamburguesa.",
+        "12m+": "Hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Cocinar la carne al 100 % por dentro."
+      ]
+    },
+    {
+      "id": "cen-hamburguesas-ternera-guisantes",
+      "title": "Hamburguesas de ternera y guisantes aplastados",
+      "shortTitle": "Hamburguesa ternera/guisantes",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "aguja de ternera picada",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "guisantes",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "cocidos y bien aplastados"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer los guisantes y chafarnos bien para eliminar cualquier forma redonda.",
+        "Mezclar con ternera picada, ajo en polvo y AOVE; formar mini-hamburguesas.",
+        "Cocinar en sartén tapada 3-4 min por lado hasta hacer por completo."
+      ],
+      "cutsByStage": {
+        "6-8m": "En tiras o bastones gruesos.",
+        "9-11m": "Media hamburguesa o trocitos tiernos.",
+        "12m+": "Mini-hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Aplastar siempre los guisantes antes de mezclar."
+      ]
+    },
+    {
+      "id": "cen-hamburguesas-pollo-aguacate",
+      "title": "Hamburguesas jugosas de pollo y aguacate",
+      "shortTitle": "Hamburguesa pollo/aguacate",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "aguacate",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro chafado"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar el pollo picado con el aguacate chafado, harina de avena y ajo en polvo.",
+        "Formar mini-hamburguesas planas y cocinar en sartén tapada 3-4 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato bastón plano o media hamburguesa.",
+        "9-11m": "Tiras cortas o trozos blandos.",
+        "12m+": "Hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Cocinar completamente el pollo por dentro."
+      ]
+    },
+    {
+      "id": "cen-hamburguesas-lentejas-arroz",
+      "title": "Hamburguesas de lentejas y arroz",
+      "shortTitle": "Hamburguesa lentejas/arroz",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "lentejas pardinas cocidas",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavadas"
+        },
+        {
+          "name": "arroz redondo",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales",
+          "note": "muy cocido"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada fina"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Chafar las lentejas bien lavadas junto con el arroz pasado y la zanahoria rallada.",
+        "Añadir comino y AOVE, formar mini-hamburguesas planas y dorar 2 min por lado tapado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana entera o partida.",
+        "9-11m": "Tiras o trozos blandos.",
+        "12m+": "Hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Acompañar con fruta o verdura rica en vitamina C."
+      ]
+    },
+    {
+      "id": "cen-hamburguesas-patata-berenjena",
+      "title": "Hamburguesas vegetales de patata, berenjena y pimiento",
+      "shortTitle": "Hamburguesa vegetal",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 22,
+      "ingredients": [
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "cocida y chafada"
+        },
+        {
+          "name": "berenjena",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y picada fina"
+        },
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y picado"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pochar berenjena y pimiento rojo pelados hasta que estén muy blandos.",
+        "Mezclar con patata cocida chafada, harina de avena y AOVE.",
+        "Formar mini-hamburguesas y dorar 2 min por lado tapado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones planos o media hamburguesa.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Hamburguesa entera."
+      }
+    },
+    {
+      "id": "cen-nuggets-pollo-espinacas",
+      "title": "Nuggets tiernos de pollo y espinacas",
+      "shortTitle": "Nuggets pollo/espinaca",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 16,
+      "ingredients": [
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "espinacas frescas",
+          "amount": 6,
+          "unit": "hoja",
+          "aisle": "fruteria",
+          "note": "picadas muy finas"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Saltear 1 min las espinacas picadas finas y dejar templar.",
+        "Mezclar con pollo picado, harina de avena y ajo en polvo; formar nuggets planos.",
+        "Cocinar tapados 3-4 min por lado hasta hacer al 100 %."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato nugget alargado de 5 cm.",
+        "9-11m": "Partidos por la mitad.",
+        "12m+": "Nuggets enteros."
+      }
+    },
+    {
+      "id": "cen-albondigas-lentejas-verduras",
+      "title": "Albóndigas planas de lentejas y verduras",
+      "shortTitle": "Albóndigas de lentejas",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "lentejas pardinas cocidas",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavadas"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada fina"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Chafar las lentejas lavadas hasta eliminar formas redondas.",
+        "Mezclar con verduras ralladas muy escurridas, harina de avena, comino y AOVE.",
+        "Formar albóndigas aplanadas y dorar 2-3 min por lado tapado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Albóndiga muy plana o bastón.",
+        "9-11m": "Partidas por la mitad.",
+        "12m+": "Albóndigas enteras."
+      }
+    },
+    {
+      "id": "cen-albondigas-berenjena",
+      "title": "Albóndigas tiernas de berenjena sin piel",
+      "shortTitle": "Albóndigas de berenjena",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "berenjena",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y cocida"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 2.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocinar la berenjena pelada hasta que quede cremosa y chafar con tenedor.",
+        "Mezclar con huevo, harina de avena, orégano y AOVE; formar albóndigas planas.",
+        "Dorar 2-3 min por lado en sartén tapada."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato bastón o tortita plana.",
+        "9-11m": "Partidas por la mitad.",
+        "12m+": "Albóndigas enteras."
+      }
+    },
+    {
+      "id": "cen-bolitas-arroz-salmon",
+      "title": "Bolitas blandas de arroz con salmón",
+      "shortTitle": "Bolitas arroz/salmón",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "pescado"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "arroz redondo",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "panaderia_cereales",
+          "note": "muy cocido"
+        },
+        {
+          "name": "salmón fresco",
+          "amount": 90,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "eneldo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer el arroz unos minutos extra hasta que quede pegajoso.",
+        "Cocinar el salmón a la plancha tapado 3 min, revisar 0 espinas y desmigar.",
+        "Mezclar con el arroz, AOVE y eneldo; formar bolitas o bastones blandos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones o bolitas grandes blandas.",
+        "9-11m": "Bolitas pequeñas ligeramente aplastadas.",
+        "12m+": "Bolitas enteras."
+      },
+      "safetyNotes": [
+        "Revisar 0 espinas meticulosamente."
+      ]
+    },
+    {
+      "id": "com-albondigas-ternera-salsa-verduras",
+      "title": "Albóndigas de ternera en salsa de verduras",
+      "shortTitle": "Albóndigas en salsa",
+      "category": "lunch",
+      "cleanliness": "medium",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 30,
+      "ingredients": [
+        {
+          "name": "aguja de ternera picada",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "puerro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pochar zanahoria, puerro y tomate pelado; cubrir con agua, cocer 15 min y triturar.",
+        "Formar mini-albóndigas de ternera planas y cocinarlas dentro de la salsa tapada 12-15 min."
+      ],
+      "cutsByStage": {
+        "6-8m": "Partir albóndigas en mitades o tiras blanditas.",
+        "9-11m": "Trozos blandos con salsa espesa.",
+        "12m+": "Albóndigas pequeñas enteras."
+      }
+    },
+    {
+      "id": "com-albondigas-pollo-calabaza",
+      "title": "Albóndigas de pollo con salsa suave de calabaza",
+      "shortTitle": "Pollo en salsa calabaza",
+      "category": "lunch",
+      "cleanliness": "medium",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 28,
+      "ingredients": [
+        {
+          "name": "pollo picado",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "calabaza",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "puerro",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "tomillo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer calabaza y puerro 12 min y triturar con AOVE hasta lograr salsa suave.",
+        "Formar mini-albóndigas de pollo planas con tomillo y cocinarlas en la salsa tapada 12 min."
+      ],
+      "cutsByStage": {
+        "6-8m": "Mitades blandas de albóndiga.",
+        "9-11m": "Trozos blandos para pinza.",
+        "12m+": "Albóndigas pequeñas enteras."
+      }
     }
   ]
 }
