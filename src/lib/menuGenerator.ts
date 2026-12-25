@@ -70,7 +70,9 @@ export function isRecipeAllowed(
   allowIntroRecipes = false
 ): boolean {
   if (dairyFree && !recipe.dairyFree) return false;
-  if (!allowIntroRecipes && recipe.allergenIntroFor) return false;
+  if (!allowIntroRecipes && recipe.allergenIntroFor && !toleratedAllergens.includes(recipe.allergenIntroFor)) {
+    return false;
+  }
   return recipe.allergens.every((a) => toleratedAllergens.includes(a));
 }
 

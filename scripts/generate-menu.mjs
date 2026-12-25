@@ -107,7 +107,7 @@ const stage = args.stage || prevMenu?.stage || '9-11m';
 const dairyFree = args['dairy-free'] !== 'false';
 const toleratedAllergens = args.allergens
   ? String(args.allergens).split(',').map((s) => s.trim()).filter(Boolean)
-  : prevMenu?.toleratedAllergens ?? ['huevo', 'gluten', 'sesamo', 'pescado', 'soja', 'frutos_secos'];
+  : prevMenu?.toleratedAllergens ?? ['huevo', 'gluten', 'sesamo', 'pescado', 'soja', 'frutos_secos', 'moluscos'];
 
 const prevIds = new Set();
 if (prevMenu?.days) {
@@ -124,7 +124,7 @@ const allowed = (cat) =>
     (r) =>
       r.category === cat &&
       (!dairyFree || r.dairyFree) &&
-      !r.allergenIntroFor &&
+      (!r.allergenIntroFor || toleratedAllergens.includes(r.allergenIntroFor)) &&
       r.allergens.every((a) => toleratedAllergens.includes(a))
   );
 

@@ -63,6 +63,7 @@ export const DEFAULT_TOLERATED_ALLERGENS: AllergenId[] = [
   'pescado',
   'soja',
   'frutos_secos',
+  'moluscos',
 ];
 
 export const AISLE_ORDER: ShoppingAisle[] = [
