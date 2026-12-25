@@ -16,7 +16,7 @@
   "days": {
     "lunes": {
       "breakfast": {
-        "recipeId": "des-pan-crema-almendra",
+        "recipeId": "des-galletas-avena-manzana",
         "sideIds": [
           "side-frambuesas-aplastadas"
         ]
@@ -28,13 +28,13 @@
         "note": "Guardería"
       },
       "snack": {
-        "recipeId": "mer-platano-crema-almendra",
+        "recipeId": "mer-pera-crema-cacahuete",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-bastones-pollo-calabacin",
+        "recipeId": "cen-bastones-merluza-patata",
         "sideIds": [
-          "side-brocoli-vapor"
+          "side-berenjena-asada"
         ],
         "batchGroup": "1",
         "batchPart": "A",
@@ -44,9 +44,9 @@
     },
     "martes": {
       "breakfast": {
-        "recipeId": "des-tortitas-avena-platano",
+        "recipeId": "des-muffins-platano-arandanos",
         "sideIds": [
-          "side-platano-daditos"
+          "side-pera-madura"
         ]
       },
       "lunch": {
@@ -56,11 +56,11 @@
         "note": "Guardería"
       },
       "snack": {
-        "recipeId": "mer-aguacate-avena",
+        "recipeId": "mer-bolitas-avena-naranja",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-albondigas-pavo-manzana",
+        "recipeId": "cen-hamburguesas-pollo-aguacate",
         "sideIds": [
           "side-coliflor-vapor"
         ],
@@ -72,34 +72,7 @@
     },
     "miercoles": {
       "breakfast": {
-        "recipeId": "des-torrija-blw",
-        "sideIds": [
-          "side-naranja-pelada"
-        ]
-      },
-      "lunch": {
-        "recipeId": null,
-        "sideIds": [],
-        "daycare": true,
-        "note": "Guardería"
-      },
-      "snack": {
-        "recipeId": "mer-pan-hummus-tomate",
-        "sideIds": []
-      },
-      "dinner": {
-        "recipeId": "cen-bastones-pollo-calabacin",
-        "sideIds": [
-          "side-judias-verdes"
-        ],
-        "batchGroup": "1",
-        "batchPart": "B",
-        "note": "Recalentar Lote 1B"
-      }
-    },
-    "jueves": {
-      "breakfast": {
-        "recipeId": "des-pan-aguacate-tahini",
+        "recipeId": "des-polenta-manzana",
         "sideIds": [
           "side-mango-daditos"
         ]
@@ -111,11 +84,38 @@
         "note": "Guardería"
       },
       "snack": {
-        "recipeId": "mer-mango-frambuesas",
+        "recipeId": "mer-melocoton-maduro",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-albondigas-pavo-manzana",
+        "recipeId": "cen-bastones-merluza-patata",
+        "sideIds": [
+          "side-aguacate-rebozado"
+        ],
+        "batchGroup": "1",
+        "batchPart": "B",
+        "note": "Recalentar Lote 1B"
+      }
+    },
+    "jueves": {
+      "breakfast": {
+        "recipeId": "des-tortilla-francesa-tiras",
+        "sideIds": [
+          "side-naranja-pelada"
+        ]
+      },
+      "lunch": {
+        "recipeId": null,
+        "sideIds": [],
+        "daycare": true,
+        "note": "Guardería"
+      },
+      "snack": {
+        "recipeId": "mer-mandarina-kiwi",
+        "sideIds": []
+      },
+      "dinner": {
+        "recipeId": "cen-hamburguesas-pollo-aguacate",
         "sideIds": [
           "side-brocoli-vapor"
         ],
@@ -126,9 +126,9 @@
     },
     "viernes": {
       "breakfast": {
-        "recipeId": "des-tortitas-calabaza-espelta",
+        "recipeId": "des-tortitas-espinaca-huevo",
         "sideIds": [
-          "side-kiwi-maduro"
+          "side-frambuesas-aplastadas"
         ]
       },
       "lunch": {
@@ -138,13 +138,13 @@
         "note": "Guardería"
       },
       "snack": {
-        "recipeId": "mer-boniato-avena",
+        "recipeId": "mer-palitos-patata-zanahoria",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-bastones-pollo-boniato",
+        "recipeId": "cen-albondigas-berenjena",
         "sideIds": [
-          "side-coliflor-vapor"
+          "side-calabacin-plancha"
         ],
         "batchGroup": "3",
         "batchPart": "A",
@@ -154,50 +154,50 @@
     },
     "sabado": {
       "breakfast": {
-        "recipeId": "des-panecillos-avena",
+        "recipeId": "des-tortitas-calabacin-avena",
         "sideIds": [
-          "side-frambuesas-aplastadas"
+          "side-kiwi-maduro"
         ]
       },
       "lunch": {
-        "recipeId": "com-guiso-pollo-arroz",
+        "recipeId": "com-solomillo-cerdo-cuscus",
         "sideIds": [
-          "side-mandarina-pelada"
+          "side-naranja-pelada"
         ]
       },
       "snack": {
-        "recipeId": "mer-pera-madura-canela",
+        "recipeId": "mer-melon-maduro",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-tortitas-garbanzo-zanahoria",
+        "recipeId": "cen-tostada-huevo-aguacate",
         "sideIds": [
-          "side-pan-tomate-aove"
+          "side-pimiento-rojo-asado"
         ],
         "note": "Cena exprés"
       }
     },
     "domingo": {
       "breakfast": {
-        "recipeId": "des-porridge-avena",
+        "recipeId": "des-bizcocho-avena-platano",
         "sideIds": [
-          "side-naranja-pelada"
+          "side-pera-madura"
         ]
       },
       "lunch": {
-        "recipeId": "com-lentejas-pardinas-comino",
+        "recipeId": "com-bastones-salmon-eneldo",
         "sideIds": [
           "side-mango-daditos"
         ]
       },
       "snack": {
-        "recipeId": "mer-manzana-microondas",
+        "recipeId": "mer-tortita-platano-expres",
         "sideIds": []
       },
       "dinner": {
-        "recipeId": "cen-bastones-pollo-boniato",
+        "recipeId": "cen-albondigas-berenjena",
         "sideIds": [
-          "side-judias-verdes"
+          "side-zanahoria-vapor"
         ],
         "batchGroup": "3",
         "batchPart": "B",
