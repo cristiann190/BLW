@@ -117,6 +117,47 @@ function pickSideForMeal(
   return [chosen.id];
 }
 
+function inferProteinFamily(recipe: Recipe): 'fish' | 'meat' | 'veg' {
+  if (recipe.allergens.includes('pescado') || recipe.allergens.includes('moluscos')) return 'fish';
+  const ingText = recipe.ingredients.map((i) => i.name.toLowerCase()).join(' ');
+  if (
+    ingText.includes('pollo') ||
+    ingText.includes('pavo') ||
+    ingText.includes('ternera') ||
+    ingText.includes('cerdo')
+  ) {
+    return 'meat';
+  }
+  return 'veg';
+}
+
+function pickBalancedBatchDinners(
+  pool: Recipe[],
+  rng: () => number,
+  previousIds: Set<string>
+): Recipe[] {
+  const ordered = (items: Recipe[]) => [
+    ...shuffle(items.filter((r) => !previousIds.has(r.id)), rng),
+    ...shuffle(items.filter((r) => previousIds.has(r.id)), rng),
+  ];
+
+  const fish = ordered(pool.filter((r) => inferProteinFamily(r) === 'fish'));
+  const meat = ordered(pool.filter((r) => inferProteinFamily(r) === 'meat'));
+  const veg = ordered(pool.filter((r) => inferProteinFamily(r) === 'veg'));
+
+  const picked: Recipe[] = [];
+  if (fish.length > 0) picked.push(fish[0]);
+  if (meat.length > 0) picked.push(meat[0]);
+  if (veg.length > 0) picked.push(veg[0]);
+
+  const fallback = ordered(pool);
+  for (const cand of fallback) {
+    if (picked.length >= 3) break;
+    if (!picked.some((p) => p.id === cand.id)) picked.push(cand);
+  }
+  return shuffle(picked, rng).slice(0, 3);
+}
+
 export function generateWeeklyMenu(options: GenerateMenuOptions): WeeklyMenu {
   const {
     recipes,
@@ -151,12 +192,12 @@ export function generateWeeklyMenu(options: GenerateMenuOptions): WeeklyMenu {
   const chosenSnacks = pickUnique(snacks, 7, rng, prevSet);
   const chosenLunches = pickUnique(lunches, 2, rng, prevSet);
 
-  // 3 distinct batch dinners for L+X, M+J, V+D
+  // 3 distinct batch dinners for L+X, M+J, V+D balanced across fish, meat & veg/legumes
   const batchPool =
     cleanBatchDinners.length >= 3
       ? cleanBatchDinners
       : allDinners.filter((r) => r.cleanliness === 'clean');
-  const chosenBatches = pickUnique(batchPool, 3, rng, prevSet);
+  const chosenBatches = pickBalancedBatchDinners(batchPool, rng, prevSet);
 
   // Saturday dinner: express clean dinner not already picked in batch
   const satPool = expressDinners.filter((r) => !chosenBatches.some((b) => b.id === r.id));

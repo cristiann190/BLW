@@ -131,12 +131,44 @@ const allowed = (cat) =>
 const breakfasts = pickUnique(allowed('breakfast'), 7, rng, prevIds);
 const snacks = pickUnique(allowed('snack'), 7, rng, prevIds);
 const lunches = pickUnique(allowed('lunch'), 2, rng, prevIds);
+function inferProteinFamily(recipe) {
+  if (recipe.allergens?.includes('pescado') || recipe.allergens?.includes('moluscos')) return 'fish';
+  const ingText = (recipe.ingredients ?? []).map((i) => i.name.toLowerCase()).join(' ');
+  if (
+    ingText.includes('pollo') ||
+    ingText.includes('pavo') ||
+    ingText.includes('ternera') ||
+    ingText.includes('cerdo')
+  ) {
+    return 'meat';
+  }
+  return 'veg';
+}
+
+function pickBalancedBatchDinners(pool, rng, prevSet) {
+  const ordered = (items) => [
+    ...shuffle(items.filter((r) => !prevSet.has(r.id)), rng),
+    ...shuffle(items.filter((r) => prevSet.has(r.id)), rng),
+  ];
+  const fish = ordered(pool.filter((r) => inferProteinFamily(r) === 'fish'));
+  const meat = ordered(pool.filter((r) => inferProteinFamily(r) === 'meat'));
+  const veg = ordered(pool.filter((r) => inferProteinFamily(r) === 'veg'));
+  const picked = [];
+  if (fish.length > 0) picked.push(fish[0]);
+  if (meat.length > 0) picked.push(meat[0]);
+  if (veg.length > 0) picked.push(veg[0]);
+  for (const cand of ordered(pool)) {
+    if (picked.length >= 3) break;
+    if (!picked.some((p) => p.id === cand.id)) picked.push(cand);
+  }
+  return shuffle(picked, rng).slice(0, 3);
+}
+
 const dinnerPool = allowed('dinner').filter((r) => r.cleanliness === 'clean');
-const batchDinners = pickUnique(
+const batchDinners = pickBalancedBatchDinners(
   dinnerPool.filter((r) => r.batchFriendly).length >= 3
     ? dinnerPool.filter((r) => r.batchFriendly)
     : dinnerPool,
-  3,
   rng,
   prevIds
 );

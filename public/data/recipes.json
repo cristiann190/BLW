@@ -56,14 +56,32 @@
       "freezable": true,
       "dairyFree": true,
       "express": true,
-      "allergens": ["huevo"],
+      "allergens": [
+        "huevo"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 10,
       "ingredients": [
-        { "name": "harina de avena", "amount": 4, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "harina de avena",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Mezclar la harina de avena, el huevo, el AOVE y un chorrito de agua en un bol.",
@@ -75,7 +93,10 @@
         "9-11m": "Ofrecer en tiras o trozos blandos del tamaño de un garbanzo para pinza.",
         "12m+": "Servir entero o cortado por la mitad."
       },
-      "safetyNotes": ["Comprobar que el huevo queda 100 % cuajado en el interior.", "Apto para congelar por unidades."]
+      "safetyNotes": [
+        "Comprobar que el huevo queda 100 % cuajado en el interior.",
+        "Apto para congelar por unidades."
+      ]
     },
     {
       "id": "des-tortitas-avena-platano",
@@ -87,15 +108,39 @@
       "freezable": true,
       "dairyFree": true,
       "express": true,
-      "allergens": ["huevo"],
+      "allergens": [
+        "huevo"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 10,
       "ingredients": [
-        { "name": "plátano", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "muy maduro" },
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "harina de avena", "amount": 3, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Chafar bien el plátano maduro con un tenedor.",
@@ -107,7 +152,9 @@
         "9-11m": "Cortar en tiras o dados blandos para practicar pinza.",
         "12m+": "Servir en tortitas pequeñas enteras."
       },
-      "safetyNotes": ["No añadir azúcar: el plátano maduro endulza de forma natural."]
+      "safetyNotes": [
+        "No añadir azúcar: el plátano maduro endulza de forma natural."
+      ]
     },
     {
       "id": "des-porridge-avena",
@@ -124,9 +171,26 @@
       "vitC": false,
       "prepMinutes": 6,
       "ingredients": [
-        { "name": "copos de avena suaves", "amount": 3, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "pera", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "madura rallada" },
-        { "name": "canela de Ceilán", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "copos de avena suaves",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "pera",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "madura rallada"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer la avena con 100 ml de agua (o leche materna/fórmula) durante 3-4 min a fuego bajo removiendo hasta espesar.",
@@ -149,15 +213,40 @@
       "freezable": true,
       "dairyFree": true,
       "express": true,
-      "allergens": ["gluten", "huevo"],
+      "allergens": [
+        "gluten",
+        "huevo"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 8,
       "ingredients": [
-        { "name": "pan 100% integral sin sal", "amount": 1, "unit": "rebanada", "aisle": "panaderia_cereales" },
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "vainilla natural sin alcohol", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "vainilla natural sin alcohol",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Batir el huevo con 2 cdas de agua (o leche materna) y una pizca de vainilla natural.",
@@ -169,7 +258,9 @@
         "9-11m": "Cortar en tiras o dados blandos.",
         "12m+": "Cortar en dados o triángulos."
       },
-      "safetyNotes": ["Usar pan 100 % integral sin sal y cuajar el huevo por completo."]
+      "safetyNotes": [
+        "Usar pan 100 % integral sin sal y cuajar el huevo por completo."
+      ]
     },
     {
       "id": "des-polenta-manzana",
@@ -180,14 +271,32 @@
       "batchFriendly": true,
       "freezable": false,
       "dairyFree": true,
-      "allergens": ["sesamo"],
+      "allergens": [
+        "sesamo"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 12,
       "ingredients": [
-        { "name": "polenta", "amount": 3, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "manzana", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelada y rallada fina" },
-        { "name": "tahini 100% sésamo sin sal", "amount": 0.5, "unit": "cdta", "aisle": "despensa" }
+        {
+          "name": "polenta",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa"
+        }
       ],
       "steps": [
         "Hervir 150 ml de agua con la manzana pelada y rallada fina.",
@@ -209,16 +318,47 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["gluten", "huevo"],
+      "allergens": [
+        "gluten",
+        "huevo"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 12,
       "ingredients": [
-        { "name": "calabaza", "amount": 60, "unit": "g", "aisle": "fruteria", "note": "cocida y chafada" },
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "harina de espelta", "amount": 3, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cdta", "aisle": "especias_basicos", "pantry": true },
-        { "name": "vainilla natural sin alcohol", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "calabaza",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida y chafada"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de espelta",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "vainilla natural sin alcohol",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Mezclar la calabaza cocida chafada con el huevo, la harina de espelta, el AOVE y la vainilla.",
@@ -241,14 +381,33 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["huevo"],
+      "allergens": [
+        "huevo"
+      ],
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 6,
       "ingredients": [
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "tomate maduro", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado y sin pepitas" },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y sin pepitas"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Batir el huevo con un chorrito mínimo de agua.",
@@ -260,7 +419,10 @@
         "9-11m": "Desmenuzar en trocitos blandos ideales para pinza.",
         "12m+": "Servir revuelto normal con cuchara o pinza."
       },
-      "safetyNotes": ["Pelar siempre el tomate.", "Cuajar el huevo al 100 %."]
+      "safetyNotes": [
+        "Pelar siempre el tomate.",
+        "Cuajar el huevo al 100 %."
+      ]
     },
     {
       "id": "des-pan-crema-almendra",
@@ -272,13 +434,27 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["gluten", "frutos_secos"],
+      "allergens": [
+        "gluten",
+        "frutos_secos"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 4,
       "ingredients": [
-        { "name": "pan 100% integral sin sal", "amount": 1, "unit": "rebanada", "aisle": "panaderia_cereales" },
-        { "name": "crema de almendra o cacahuete 100%", "amount": 0.5, "unit": "cdta", "aisle": "despensa", "note": "sin sal ni azúcar" }
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "crema de almendra o cacahuete 100%",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa",
+          "note": "sin sal ni azúcar"
+        }
       ],
       "steps": [
         "Tostar muy ligeramente el pan integral sin sal para que no forme bola gomosa.",
@@ -290,7 +466,9 @@
         "9-11m": "Tiras o dados pequeños blandos.",
         "12m+": "Media rebanada o triángulos."
       },
-      "safetyNotes": ["Untar SIEMPRE en capa muy fina: nunca a cucharadas ni en pegotes."]
+      "safetyNotes": [
+        "Untar SIEMPRE en capa muy fina: nunca a cucharadas ni en pegotes."
+      ]
     },
     {
       "id": "des-pan-aguacate-tahini",
@@ -302,14 +480,33 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["gluten", "sesamo"],
+      "allergens": [
+        "gluten",
+        "sesamo"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 5,
       "ingredients": [
-        { "name": "pan 100% integral sin sal", "amount": 1, "unit": "rebanada", "aisle": "panaderia_cereales" },
-        { "name": "aguacate", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "maduro chafado" },
-        { "name": "tahini 100% sésamo sin sal", "amount": 0.5, "unit": "cdta", "aisle": "despensa" }
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aguacate",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro chafado"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa"
+        }
       ],
       "steps": [
         "Tostar ligeramente el pan 100 % integral sin sal.",
@@ -332,13 +529,26 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["frutos_secos"],
+      "allergens": [
+        "frutos_secos"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "plátano", "amount": 0.5, "unit": "ud", "aisle": "fruteria" },
-        { "name": "crema de almendra o cacahuete 100%", "amount": 0.5, "unit": "cdta", "aisle": "despensa", "note": "capa finísima" }
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "crema de almendra o cacahuete 100%",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa",
+          "note": "capa finísima"
+        }
       ],
       "steps": [
         "Cortar medio plátano según la etapa (chupa-chups con cáscara en la base para 6-8m o en gajos/daditos para 9m+).",
@@ -365,8 +575,20 @@
       "vitC": false,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "pera", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "muy madura" },
-        { "name": "canela de Ceilán", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pera",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy madura"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pelar la pera si tiene la piel dura y comprobar que cede fácilmente al presionarla (si no, cocer al vapor 3 min).",
@@ -393,8 +615,19 @@
       "vitC": false,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "aguacate", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "maduro" },
-        { "name": "harina de avena", "amount": 1, "unit": "cda", "aisle": "panaderia_cereales" }
+        {
+          "name": "aguacate",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        }
       ],
       "steps": [
         "Cortar el aguacate maduro en gajos o dados.",
@@ -416,14 +649,33 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["gluten", "sesamo"],
+      "allergens": [
+        "gluten",
+        "sesamo"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "pan 100% integral sin sal", "amount": 1, "unit": "rebanada", "aisle": "panaderia_cereales" },
-        { "name": "garbanzos cocidos", "amount": 35, "unit": "g", "aisle": "despensa", "note": "muy lavados" },
-        { "name": "tahini 100% sésamo sin sal", "amount": 0.5, "unit": "cdta", "aisle": "despensa" }
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "garbanzos cocidos",
+          "amount": 35,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavados"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa"
+        }
       ],
       "steps": [
         "Tostar ligeramente el pan 100 % integral sin sal.",
@@ -450,8 +702,20 @@
       "vitC": false,
       "prepMinutes": 5,
       "ingredients": [
-        { "name": "manzana", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelada" },
-        { "name": "canela de Ceilán", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pelar la manzana y cortar en gajos gruesos sin pepitas.",
@@ -463,7 +727,9 @@
         "9-11m": "Trocitos blandos del tamaño de un garbanzo.",
         "12m+": "Gajos blandos o manzana fina."
       },
-      "safetyNotes": ["Nunca ofrecer manzana cruda dura a menores de 1 año."]
+      "safetyNotes": [
+        "Nunca ofrecer manzana cruda dura a menores de 1 año."
+      ]
     },
     {
       "id": "mer-mandarina-kiwi",
@@ -480,8 +746,19 @@
       "vitC": true,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "mandarina", "amount": 1, "unit": "ud", "aisle": "fruteria" },
-        { "name": "kiwi", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "maduro" }
+        {
+          "name": "mandarina",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "kiwi",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        }
       ],
       "steps": [
         "Pelar la mandarina quitando las pieles blancas gruesas y posibles pepitas.",
@@ -508,8 +785,19 @@
       "vitC": true,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "mango", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "maduro" },
-        { "name": "frambuesas", "amount": 4, "unit": "ud", "aisle": "fruteria" }
+        {
+          "name": "mango",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        },
+        {
+          "name": "frambuesas",
+          "amount": 4,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
       ],
       "steps": [
         "Cortar el mango maduro en tiras o dados (si resbala, pasar ligeramente por harina de avena).",
@@ -536,8 +824,19 @@
       "vitC": true,
       "prepMinutes": 5,
       "ingredients": [
-        { "name": "boniato", "amount": 0.5, "unit": "ud", "aisle": "fruteria" },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "boniato",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pelar y cortar el boniato en bastones.",
@@ -564,16 +863,72 @@
       "vitC": true,
       "prepMinutes": 35,
       "ingredients": [
-        { "name": "aguja de ternera", "amount": 120, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "puerro", "amount": 0.5, "unit": "ud", "aisle": "fruteria" },
-        { "name": "zanahoria", "amount": 1, "unit": "ud", "aisle": "fruteria" },
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pequeña" },
-        { "name": "pimiento rojo", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "pelado" },
-        { "name": "tomate maduro", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "rallado" },
-        { "name": "coliflor", "amount": 100, "unit": "g", "aisle": "fruteria" },
-        { "name": "pimentón dulce", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "ajo en polvo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "aguja de ternera",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "puerro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallado"
+        },
+        {
+          "name": "coliflor",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "pimentón dulce",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Dorar la aguja de ternera en trozos con un hilo de AOVE.",
@@ -586,7 +941,9 @@
         "9-11m": "Carne deshilachada corta + florecitas de coliflor bien tiernas.",
         "12m+": "Trocitos blandos de carne y verdura."
       },
-      "safetyNotes": ["Pelar siempre el pimiento rojo."]
+      "safetyNotes": [
+        "Pelar siempre el pimiento rojo."
+      ]
     },
     {
       "id": "com-ragu-ternera-verduras",
@@ -597,20 +954,73 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["gluten"],
+      "allergens": [
+        "gluten"
+      ],
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 30,
       "ingredients": [
-        { "name": "aguja de ternera picada", "amount": 100, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "puerro", "amount": 0.5, "unit": "ud", "aisle": "fruteria" },
-        { "name": "zanahoria", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "rallada fina" },
-        { "name": "calabacín", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado y rallado" },
-        { "name": "pimiento rojo", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "pelado y picado" },
-        { "name": "tomate maduro", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "rallado" },
-        { "name": "cuscús", "amount": 2, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "orégano", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "aguja de ternera picada",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "puerro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada fina"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado"
+        },
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y picado"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallado"
+        },
+        {
+          "name": "cuscús",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pochar puerro, zanahoria, calabacín y pimiento rojo pelado con AOVE.",
@@ -632,15 +1042,39 @@
       "batchFriendly": false,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["gluten"],
+      "allergens": [
+        "gluten"
+      ],
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 18,
       "ingredients": [
-        { "name": "solomillo de cerdo", "amount": 40, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "pimiento rojo", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "en tiras, pelar tras cocinar" },
-        { "name": "cuscús", "amount": 2, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "solomillo de cerdo",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "en tiras, pelar tras cocinar"
+        },
+        {
+          "name": "cuscús",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocinar el cerdo y el pimiento en sartén tapada con AOVE y chorrito de agua a fuego bajo hasta que esté 100 % hecho.",
@@ -667,10 +1101,33 @@
       "vitC": false,
       "prepMinutes": 35,
       "ingredients": [
-        { "name": "contramuslo de pollo sin piel", "amount": 1, "unit": "ud", "aisle": "carniceria_pescaderia", "note": "deshuesado" },
-        { "name": "calabacín", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado en dados" },
-        { "name": "arroz redondo", "amount": 40, "unit": "g", "aisle": "panaderia_cereales" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "contramuslo de pollo sin piel",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "carniceria_pescaderia",
+          "note": "deshuesado"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado en dados"
+        },
+        {
+          "name": "arroz redondo",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pochar el calabacín pelado y el pollo deshuesado en AOVE.",
@@ -692,15 +1149,41 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["pescado"],
+      "allergens": [
+        "pescado"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 20,
       "ingredients": [
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "mediana" },
-        { "name": "bacalao fresco desalado", "amount": 120, "unit": "g", "aisle": "carniceria_pescaderia", "note": "lomo limpio" },
-        { "name": "ajo en polvo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "mediana"
+        },
+        {
+          "name": "bacalao fresco desalado",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer la patata al vapor 12 min; añadir el bacalao los últimos 4 min.",
@@ -712,7 +1195,9 @@
         "9-11m": "Albóndigas pequeñas aplastadas.",
         "12m+": "Albóndigas enteras blandas."
       },
-      "safetyNotes": ["Revisar 0 espinas con las yemas de los dedos."]
+      "safetyNotes": [
+        "Revisar 0 espinas con las yemas de los dedos."
+      ]
     },
     {
       "id": "com-bastones-salmon-eneldo",
@@ -723,15 +1208,41 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["pescado"],
+      "allergens": [
+        "pescado"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 18,
       "ingredients": [
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pequeña" },
-        { "name": "salmón fresco", "amount": 50, "unit": "g", "aisle": "carniceria_pescaderia", "note": "lomo limpio" },
-        { "name": "eneldo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "salmón fresco",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "eneldo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer la patata y chafar con tenedor.",
@@ -743,7 +1254,9 @@
         "9-11m": "Bastones cortos o trozos blandos.",
         "12m+": "Bastones o medallones."
       },
-      "safetyNotes": ["Revisar 0 espinas antes de mezclar."]
+      "safetyNotes": [
+        "Revisar 0 espinas antes de mezclar."
+      ]
     },
     {
       "id": "com-trucha-vapor",
@@ -755,15 +1268,41 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["pescado"],
+      "allergens": [
+        "pescado"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "trucha o caballa fresca", "amount": 40, "unit": "g", "aisle": "carniceria_pescaderia", "note": "lomo limpio" },
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pequeña" },
-        { "name": "calabacín", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "pelado en dados" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "trucha o caballa fresca",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado en dados"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocinar patata y calabacín al vapor hasta ablandar; añadir el pescado los últimos 4-5 min.",
@@ -775,7 +1314,9 @@
         "9-11m": "Lascas pequeñas y dados blandos para pinza.",
         "12m+": "Trozos normales sin espinas."
       },
-      "safetyNotes": ["Revisar 0 espinas con las yemas de los dedos."]
+      "safetyNotes": [
+        "Revisar 0 espinas con las yemas de los dedos."
+      ]
     },
     {
       "id": "com-lentejas-rojas-jengibre",
@@ -792,11 +1333,41 @@
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "lentejas rojas", "amount": 50, "unit": "g", "aisle": "despensa", "note": "vienen peladas" },
-        { "name": "calabaza", "amount": 60, "unit": "g", "aisle": "fruteria", "note": "en dados" },
-        { "name": "zanahoria", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "picada fina" },
-        { "name": "jengibre en polvo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cdta", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "lentejas rojas",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "vienen peladas"
+        },
+        {
+          "name": "calabaza",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "en dados"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "picada fina"
+        },
+        {
+          "name": "jengibre en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Hervir las lentejas rojas con la calabaza, zanahoria y pizca de jengibre 10-12 min hasta que se deshagan solas.",
@@ -807,7 +1378,9 @@
         "9-11m": "Espesas para precuchara o dipear con bastón de pan/verdura.",
         "12m+": "Servir con cuchara infantil."
       },
-      "safetyNotes": ["Acompañar siempre con fruta rica en vitamina C para absorber el hierro."]
+      "safetyNotes": [
+        "Acompañar siempre con fruta rica en vitamina C para absorber el hierro."
+      ]
     },
     {
       "id": "com-lentejas-pardinas-comino",
@@ -823,11 +1396,39 @@
       "vitC": false,
       "prepMinutes": 30,
       "ingredients": [
-        { "name": "lentejas pardinas", "amount": 60, "unit": "g", "aisle": "despensa" },
-        { "name": "zanahoria", "amount": 1, "unit": "ud", "aisle": "fruteria" },
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pequeña" },
-        { "name": "comino molido", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "lentejas pardinas",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "despensa"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer 25-30 min (12 min en olla rápida) con zanahoria, patata y comino.",
@@ -854,11 +1455,40 @@
       "vitC": false,
       "prepMinutes": 12,
       "ingredients": [
-        { "name": "alubias blancas cocidas", "amount": 100, "unit": "g", "aisle": "despensa", "note": "de bote, muy lavadas" },
-        { "name": "puerro", "amount": 0.25, "unit": "ud", "aisle": "fruteria" },
-        { "name": "calabaza", "amount": 60, "unit": "g", "aisle": "fruteria", "note": "en dados" },
-        { "name": "comino molido", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "alubias blancas cocidas",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "de bote, muy lavadas"
+        },
+        {
+          "name": "puerro",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "calabaza",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "en dados"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Lavar muy bien las alubias de bote bajo el grifo hasta que no salga espuma.",
@@ -870,7 +1500,9 @@
         "9-11m": "Aplastar ligeramente cada alubia para pinza.",
         "12m+": "Enteras si son muy tiernas."
       },
-      "safetyNotes": ["Lavar muy bien las legumbres de bote para retirar la sal."]
+      "safetyNotes": [
+        "Lavar muy bien las legumbres de bote para retirar la sal."
+      ]
     },
     {
       "id": "com-macarrones-pollo-calabacin",
@@ -881,17 +1513,53 @@
       "batchFriendly": false,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["gluten"],
+      "allergens": [
+        "gluten"
+      ],
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 18,
       "ingredients": [
-        { "name": "macarrones o hélices", "amount": 40, "unit": "g", "aisle": "panaderia_cereales" },
-        { "name": "calabacín", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado y rallado" },
-        { "name": "tomate maduro", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "rallado" },
-        { "name": "pollo picado", "amount": 35, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "orégano", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "macarrones o hélices",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallado"
+        },
+        {
+          "name": "pollo picado",
+          "amount": 35,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer la pasta 2-3 min extra para que quede muy tierna.",
@@ -913,16 +1581,47 @@
       "batchFriendly": true,
       "freezable": false,
       "dairyFree": true,
-      "allergens": ["huevo"],
+      "allergens": [
+        "huevo"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 22,
       "ingredients": [
-        { "name": "arroz redondo", "amount": 40, "unit": "g", "aisle": "panaderia_cereales" },
-        { "name": "patata", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "o boniato cocido" },
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados", "note": "cocido duro" },
-        { "name": "cúrcuma", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "arroz redondo",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "patata",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "o boniato cocido"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados",
+          "note": "cocido duro"
+        },
+        {
+          "name": "cúrcuma",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer el arroz con una pizca de cúrcuma hasta que quede pasado y pegajoso.",
@@ -944,17 +1643,48 @@
       "batchFriendly": false,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["moluscos"],
+      "allergens": [
+        "moluscos"
+      ],
       "allergenIntroFor": "moluscos",
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 25,
       "ingredients": [
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pequeña" },
-        { "name": "calabaza", "amount": 80, "unit": "g", "aisle": "fruteria" },
-        { "name": "almejas peladas sin sal", "amount": 25, "unit": "g", "aisle": "carniceria_pescaderia", "note": "muy picadas" },
-        { "name": "perejil fresco", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cdta", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña"
+        },
+        {
+          "name": "calabaza",
+          "amount": 80,
+          "unit": "g",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "almejas peladas sin sal",
+          "amount": 25,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "muy picadas"
+        },
+        {
+          "name": "perejil fresco",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer patata y calabaza al vapor y chafar bien.",
@@ -966,7 +1696,10 @@
         "9-11m": "Croquetitas pequeñas aplastadas.",
         "12m+": "Croquetitas enteras."
       },
-      "safetyNotes": ["Descartar siempre el caldo de las almejas (concentra sal marina).", "Picar muy finas para evitar textura gomosa."]
+      "safetyNotes": [
+        "Descartar siempre el caldo de las almejas (concentra sal marina).",
+        "Picar muy finas para evitar textura gomosa."
+      ]
     },
     {
       "id": "com-arroz-meloso-almejas",
@@ -977,17 +1710,48 @@
       "batchFriendly": false,
       "freezable": false,
       "dairyFree": true,
-      "allergens": ["moluscos"],
+      "allergens": [
+        "moluscos"
+      ],
       "allergenIntroFor": "moluscos",
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 22,
       "ingredients": [
-        { "name": "arroz redondo", "amount": 40, "unit": "g", "aisle": "panaderia_cereales" },
-        { "name": "calabacín", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "pelado en dados" },
-        { "name": "guisantes", "amount": 1, "unit": "cda", "aisle": "despensa", "note": "aplastados" },
-        { "name": "almejas peladas sin sal", "amount": 25, "unit": "g", "aisle": "carniceria_pescaderia", "note": "muy picadas" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "arroz redondo",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado en dados"
+        },
+        {
+          "name": "guisantes",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "despensa",
+          "note": "aplastados"
+        },
+        {
+          "name": "almejas peladas sin sal",
+          "amount": 25,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "muy picadas"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer arroz, calabacín y guisantes unos minutos extra hasta que quede pegajoso.",
@@ -998,7 +1762,9 @@
         "9-11m": "Bolitas pequeñas para pinza.",
         "12m+": "Servir meloso en cuenco o en bolitas."
       },
-      "safetyNotes": ["Aplastar los guisantes y picar muy finas las almejas."]
+      "safetyNotes": [
+        "Aplastar los guisantes y picar muy finas las almejas."
+      ]
     },
     {
       "id": "com-fideua-almejas",
@@ -1009,16 +1775,42 @@
       "batchFriendly": false,
       "freezable": false,
       "dairyFree": true,
-      "allergens": ["gluten", "moluscos"],
+      "allergens": [
+        "gluten",
+        "moluscos"
+      ],
       "allergenIntroFor": "moluscos",
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 20,
       "ingredients": [
-        { "name": "tomate maduro", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "pelado y rallado" },
-        { "name": "fideos gruesos n.º 4", "amount": 40, "unit": "g", "aisle": "panaderia_cereales" },
-        { "name": "almejas peladas sin sal", "amount": 25, "unit": "g", "aisle": "carniceria_pescaderia", "note": "muy picadas" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "tomate maduro",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado"
+        },
+        {
+          "name": "fideos gruesos n.º 4",
+          "amount": 40,
+          "unit": "g",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "almejas peladas sin sal",
+          "amount": 25,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "muy picadas"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Pochar el tomate rallado en AOVE.",
@@ -1045,11 +1837,41 @@
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "pollo picado", "amount": 150, "unit": "g", "aisle": "carniceria_pescaderia", "note": "picado dos veces" },
-        { "name": "calabacín", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado, rallado y muy escurrido" },
-        { "name": "cúrcuma", "amount": 0.25, "unit": "cdta", "aisle": "especias_basicos", "pantry": true },
-        { "name": "ajo en polvo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "picado dos veces"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y muy escurrido"
+        },
+        {
+          "name": "cúrcuma",
+          "amount": 0.25,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Escurrir muy bien el calabacín rallado apretándolo con las manos o un paño.",
@@ -1061,7 +1883,10 @@
         "9-11m": "Bastones o trozos blandos pequeños.",
         "12m+": "Bastones o mini-hamburguesas."
       },
-      "safetyNotes": ["Cocinar siempre 100 % por dentro (sin partes rosadas).", "Ideal para hacer lote doble y congelar."]
+      "safetyNotes": [
+        "Cocinar siempre 100 % por dentro (sin partes rosadas).",
+        "Ideal para hacer lote doble y congelar."
+      ]
     },
     {
       "id": "cen-bastones-pollo-boniato",
@@ -1077,10 +1902,33 @@
       "vitC": true,
       "prepMinutes": 18,
       "ingredients": [
-        { "name": "pollo picado", "amount": 150, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "boniato", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "cocido y chafado" },
-        { "name": "orégano", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "boniato",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "cocido y chafado"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer el boniato (3-4 min al microondas tapado) y chafar.",
@@ -1092,7 +1940,9 @@
         "9-11m": "Bastones o trocitos tiernos.",
         "12m+": "Bastones enteros."
       },
-      "safetyNotes": ["Apto para congelar en crudo o ya cocinados."]
+      "safetyNotes": [
+        "Apto para congelar en crudo o ya cocinados."
+      ]
     },
     {
       "id": "cen-tortitas-garbanzo-zanahoria",
@@ -1109,11 +1959,40 @@
       "vitC": false,
       "prepMinutes": 12,
       "ingredients": [
-        { "name": "harina de garbanzo", "amount": 4, "unit": "cda", "aisle": "despensa" },
-        { "name": "zanahoria", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "rallada muy fina" },
-        { "name": "comino molido", "amount": 0.25, "unit": "cdta", "aisle": "especias_basicos", "pantry": true },
-        { "name": "pimentón dulce", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cdta", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "harina de garbanzo",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "despensa"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada muy fina"
+        },
+        {
+          "name": "comino molido",
+          "amount": 0.25,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "pimentón dulce",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Batir harina de garbanzo, media taza de agua, AOVE y especias sin grumos.",
@@ -1135,16 +2014,48 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["soja"],
+      "allergens": [
+        "soja"
+      ],
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "tofu firme", "amount": 120, "unit": "g", "aisle": "refrigerados", "note": "bien escurrido" },
-        { "name": "zanahoria", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "rallada fina" },
-        { "name": "harina de avena", "amount": 1, "unit": "cda", "aisle": "panaderia_cereales", "note": "para compactar" },
-        { "name": "pimentón dulce", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "tofu firme",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "refrigerados",
+          "note": "bien escurrido"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada fina"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales",
+          "note": "para compactar"
+        },
+        {
+          "name": "pimentón dulce",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Escurrir muy bien el tofu firme y desmigar con las manos o tenedor.",
@@ -1171,10 +2082,33 @@
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "pavo picado", "amount": 150, "unit": "g", "aisle": "carniceria_pescaderia" },
-        { "name": "manzana", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelada y rallada fina" },
-        { "name": "tomillo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pavo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "tomillo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Mezclar la carne picada de pavo con la manzana pelada y rallada fina y tomillo molido.",
@@ -1186,7 +2120,9 @@
         "9-11m": "Partidas por la mitad o en trocitos tiernos.",
         "12m+": "Albóndigas planas enteras."
       },
-      "safetyNotes": ["La manzana evita que el pavo quede seco."]
+      "safetyNotes": [
+        "La manzana evita que el pavo quede seco."
+      ]
     },
     {
       "id": "cen-bastones-merluza-patata",
@@ -1197,16 +2133,48 @@
       "batchFriendly": true,
       "freezable": true,
       "dairyFree": true,
-      "allergens": ["pescado"],
+      "allergens": [
+        "pescado"
+      ],
       "ironRich": false,
       "vitC": false,
       "prepMinutes": 20,
       "ingredients": [
-        { "name": "merluza fresca", "amount": 120, "unit": "g", "aisle": "carniceria_pescaderia", "note": "lomo limpio (o rape)" },
-        { "name": "patata", "amount": 1, "unit": "ud", "aisle": "fruteria", "note": "mediana" },
-        { "name": "calabacín", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "pelado (o guisantes aplastados)" },
-        { "name": "ajo en polvo", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "merluza fresca",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio (o rape)"
+        },
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "mediana"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado (o guisantes aplastados)"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cocer patata y calabacín al vapor 12 min; añadir la merluza los últimos 4 min.",
@@ -1218,7 +2186,9 @@
         "9-11m": "Bastones cortos o bolitas aplastadas.",
         "12m+": "Bastones enteros."
       },
-      "safetyNotes": ["Revisar 0 espinas meticulosamente."]
+      "safetyNotes": [
+        "Revisar 0 espinas meticulosamente."
+      ]
     },
     {
       "id": "cen-bastones-alubia-calabaza",
@@ -1234,11 +2204,40 @@
       "vitC": false,
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "alubias blancas cocidas", "amount": 100, "unit": "g", "aisle": "despensa", "note": "de bote, muy lavadas" },
-        { "name": "calabaza", "amount": 80, "unit": "g", "aisle": "fruteria", "note": "cocida y bien escurrida" },
-        { "name": "harina de avena", "amount": 1, "unit": "cda", "aisle": "panaderia_cereales" },
-        { "name": "comino molido", "amount": null, "unit": "pizca", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "alubias blancas cocidas",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "de bote, muy lavadas"
+        },
+        {
+          "name": "calabaza",
+          "amount": 80,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida y bien escurrida"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Lavar bien las alubias de bote y triturar en seco con la calabaza cocida para eliminar pieles.",
@@ -1261,15 +2260,39 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["huevo"],
+      "allergens": [
+        "huevo"
+      ],
       "ironRich": true,
       "vitC": true,
       "prepMinutes": 6,
       "ingredients": [
-        { "name": "huevo", "amount": 1, "unit": "ud", "aisle": "refrigerados" },
-        { "name": "espinacas frescas", "amount": 4, "unit": "hoja", "aisle": "fruteria", "note": "picadas finas (o calabacín rallado)" },
-        { "name": "boniato", "amount": 0.5, "unit": "ud", "aisle": "fruteria" },
-        { "name": "aceite de oliva virgen extra", "amount": 1, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "espinacas frescas",
+          "amount": 4,
+          "unit": "hoja",
+          "aisle": "fruteria",
+          "note": "picadas finas (o calabacín rallado)"
+        },
+        {
+          "name": "boniato",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Cortar el boniato en bastones, poner en plato hondo con 1 cda de agua y AOVE, tapar y cocinar 3-4 min al microondas.",
@@ -1281,7 +2304,9 @@
         "9-11m": "Tiras cortas o daditos blandos.",
         "12m+": "Tiras o cuñas de tortilla."
       },
-      "safetyNotes": ["Cuajar la tortilla al 100 % por ambos lados."]
+      "safetyNotes": [
+        "Cuajar la tortilla al 100 % por ambos lados."
+      ]
     },
     {
       "id": "cen-hummus-suave-bastones",
@@ -1292,16 +2317,41 @@
       "batchFriendly": true,
       "freezable": false,
       "dairyFree": true,
-      "allergens": ["sesamo"],
+      "allergens": [
+        "sesamo"
+      ],
       "allergenIntroFor": "sesamo",
       "ironRich": true,
       "vitC": false,
       "prepMinutes": 8,
       "ingredients": [
-        { "name": "garbanzos cocidos", "amount": 200, "unit": "g", "aisle": "despensa", "note": "muy lavados bajo el grifo" },
-        { "name": "tahini 100% sésamo sin sal", "amount": 1, "unit": "cdta", "aisle": "despensa" },
-        { "name": "comino molido", "amount": 0.25, "unit": "cdta", "aisle": "especias_basicos", "pantry": true },
-        { "name": "aceite de oliva virgen extra", "amount": 2, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "garbanzos cocidos",
+          "amount": 200,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavados bajo el grifo"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "despensa"
+        },
+        {
+          "name": "comino molido",
+          "amount": 0.25,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
       "steps": [
         "Triturar todo con 2-3 cdas de agua a máxima potencia hasta obtener una crema fina sin pieles.",
@@ -1327,9 +2377,16 @@
       "vitC": true,
       "prepMinutes": 8,
       "ingredients": [
-        { "name": "coliflor", "amount": 60, "unit": "g", "aisle": "fruteria" }
+        {
+          "name": "coliflor",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Cocer al vapor hasta que el tallo se deshaga fácilmente entre los dedos."],
+      "steps": [
+        "Cocer al vapor hasta que el tallo se deshaga fácilmente entre los dedos."
+      ],
       "cutsByStage": {
         "6-8m": "Arbolito grande entero.",
         "9-11m": "Florecitas tiernas picadas.",
@@ -1350,9 +2407,16 @@
       "vitC": true,
       "prepMinutes": 10,
       "ingredients": [
-        { "name": "judías verdes", "amount": 50, "unit": "g", "aisle": "fruteria" }
+        {
+          "name": "judías verdes",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Quitar puntas y hebras; cocer al vapor hasta que queden muy tiernas."],
+      "steps": [
+        "Quitar puntas y hebras; cocer al vapor hasta que queden muy tiernas."
+      ],
       "cutsByStage": {
         "6-8m": "Enteras bien blanditas.",
         "9-11m": "Cortadas en trozos de 2 cm.",
@@ -1371,10 +2435,23 @@
       "allergens": [],
       "prepMinutes": 15,
       "ingredients": [
-        { "name": "berenjena", "amount": 0.25, "unit": "ud", "aisle": "fruteria" },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "berenjena",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
-      "steps": ["Pelar la berenjena, cortar en bastones y asar o hacer en sartén tapada con AOVE hasta que esté cremosa."],
+      "steps": [
+        "Pelar la berenjena, cortar en bastones y asar o hacer en sartén tapada con AOVE hasta que esté cremosa."
+      ],
       "cutsByStage": {
         "6-8m": "Bastones gruesos sin piel.",
         "9-11m": "Tiras o dados blandos sin piel.",
@@ -1395,9 +2472,16 @@
       "vitC": true,
       "prepMinutes": 8,
       "ingredients": [
-        { "name": "brócoli", "amount": 60, "unit": "g", "aisle": "fruteria" }
+        {
+          "name": "brócoli",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Cocer al vapor 6-8 min hasta que se deshaga al apretarlo entre índice y pulgar."],
+      "steps": [
+        "Cocer al vapor 6-8 min hasta que se deshaga al apretarlo entre índice y pulgar."
+      ],
       "cutsByStage": {
         "6-8m": "Arbolito grande para agarre palmar.",
         "9-11m": "Florecitas tiernas.",
@@ -1414,13 +2498,27 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["frutos_secos"],
+      "allergens": [
+        "frutos_secos"
+      ],
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "aguacate", "amount": 0.25, "unit": "ud", "aisle": "fruteria" },
-        { "name": "almendra molida", "amount": 1, "unit": "cdta", "aisle": "despensa" }
+        {
+          "name": "aguacate",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "almendra molida",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "despensa"
+        }
       ],
-      "steps": ["Cortar el aguacate maduro y rebozar ligeramente en almendra molida para facilitar el agarre."],
+      "steps": [
+        "Cortar el aguacate maduro y rebozar ligeramente en almendra molida para facilitar el agarre."
+      ],
       "cutsByStage": {
         "6-8m": "Gajos gruesos rebozados.",
         "9-11m": "Dados medianos rebozados.",
@@ -1441,9 +2539,16 @@
       "vitC": true,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "naranja", "amount": 0.5, "unit": "ud", "aisle": "fruteria" }
+        {
+          "name": "naranja",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Retirar piel y membranas blancas gruesas, revisar que no haya pepitas."],
+      "steps": [
+        "Retirar piel y membranas blancas gruesas, revisar que no haya pepitas."
+      ],
       "cutsByStage": {
         "6-8m": "Gajos grandes en suprema.",
         "9-11m": "Trocitos sin membrana.",
@@ -1464,9 +2569,16 @@
       "vitC": true,
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "mandarina", "amount": 1, "unit": "ud", "aisle": "fruteria" }
+        {
+          "name": "mandarina",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Pelar quitando hilos blancos y revisar que no lleve semillas."],
+      "steps": [
+        "Pelar quitando hilos blancos y revisar que no lleve semillas."
+      ],
       "cutsByStage": {
         "6-8m": "Gajos limpios.",
         "9-11m": "Gajos partidos por la mitad si son grandes.",
@@ -1487,9 +2599,17 @@
       "vitC": true,
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "kiwi", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "maduro" }
+        {
+          "name": "kiwi",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        }
       ],
-      "steps": ["Pelar y cortar según etapa."],
+      "steps": [
+        "Pelar y cortar según etapa."
+      ],
       "cutsByStage": {
         "6-8m": "Gajos largos gruesos.",
         "9-11m": "Daditos blandos.",
@@ -1509,9 +2629,16 @@
       "allergens": [],
       "prepMinutes": 1,
       "ingredients": [
-        { "name": "plátano", "amount": 0.5, "unit": "ud", "aisle": "fruteria" }
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Pelar y ofrecer en formato chupa-chups o en daditos/tiras."],
+      "steps": [
+        "Pelar y ofrecer en formato chupa-chups o en daditos/tiras."
+      ],
       "cutsByStage": {
         "6-8m": "Formato chupa-chups con cáscara en la base.",
         "9-11m": "Daditos o tiras longitudinales.",
@@ -1532,9 +2659,17 @@
       "vitC": true,
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "mango", "amount": 0.25, "unit": "ud", "aisle": "fruteria", "note": "maduro" }
+        {
+          "name": "mango",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        }
       ],
-      "steps": ["Pelar y cortar según etapa."],
+      "steps": [
+        "Pelar y cortar según etapa."
+      ],
       "cutsByStage": {
         "6-8m": "Tiras gruesas.",
         "9-11m": "Daditos blandos.",
@@ -1554,9 +2689,17 @@
       "allergens": [],
       "prepMinutes": 2,
       "ingredients": [
-        { "name": "pera", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "madura" }
+        {
+          "name": "pera",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "madura"
+        }
       ],
-      "steps": ["Pelar si la piel es dura y comprobar que está blanda."],
+      "steps": [
+        "Pelar si la piel es dura y comprobar que está blanda."
+      ],
       "cutsByStage": {
         "6-8m": "Gajos gruesos largos.",
         "9-11m": "Daditos blandos.",
@@ -1577,9 +2720,16 @@
       "vitC": true,
       "prepMinutes": 1,
       "ingredients": [
-        { "name": "frambuesas", "amount": 4, "unit": "ud", "aisle": "fruteria" }
+        {
+          "name": "frambuesas",
+          "amount": 4,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
       ],
-      "steps": ["Lavar y aplastar ligeramente con los dedos o tenedor."],
+      "steps": [
+        "Lavar y aplastar ligeramente con los dedos o tenedor."
+      ],
       "cutsByStage": {
         "6-8m": "Aplastadas.",
         "9-11m": "Aplastadas o partidas por la mitad.",
@@ -1596,19 +2746,1889 @@
       "freezable": false,
       "dairyFree": true,
       "express": true,
-      "allergens": ["gluten"],
+      "allergens": [
+        "gluten"
+      ],
       "vitC": true,
       "prepMinutes": 3,
       "ingredients": [
-        { "name": "pan 100% integral sin sal", "amount": 1, "unit": "rebanada", "aisle": "panaderia_cereales" },
-        { "name": "tomate maduro", "amount": 0.5, "unit": "ud", "aisle": "fruteria", "note": "rallado" },
-        { "name": "aceite de oliva virgen extra", "amount": 0.5, "unit": "cda", "aisle": "especias_basicos", "pantry": true }
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallado"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
       ],
-      "steps": ["Tostar ligeramente el pan, untar tomate rallado y añadir unas gotas de AOVE."],
+      "steps": [
+        "Tostar ligeramente el pan, untar tomate rallado y añadir unas gotas de AOVE."
+      ],
       "cutsByStage": {
         "6-8m": "Bastones de 5-7 cm.",
         "9-11m": "Tiras o dados.",
         "12m+": "Rebanada partida."
+      }
+    },
+    {
+      "id": "des-crepes-avena-manzana",
+      "title": "Crepes finas de avena, manzana y canela",
+      "shortTitle": "Crepes de manzana",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Batir el huevo con la harina de avena, un chorrito de agua, la manzana rallada fina y canela.",
+        "Extender una capa fina en sartén antiadherente a fuego bajo con tapa y cocinar 2 min por lado.",
+        "Enrollar y cortar en tiras anchas o dados blandos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Enrollada y cortada en bastones de 5-7 cm.",
+        "9-11m": "Tiras cortas o trocitos blandos para pinza.",
+        "12m+": "Enrollada entera o partida por la mitad."
+      },
+      "safetyNotes": [
+        "Asegurar que el huevo queda 100 % cuajado."
+      ]
+    },
+    {
+      "id": "des-muffins-platano-avena",
+      "title": "Mini-muffins de plátano y avena sin azúcar",
+      "shortTitle": "Muffins de plátano",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Chafar el plátano y mezclar con huevo, AOVE, harina de avena y canela.",
+        "Repartir en moldes de silicona pequeños.",
+        "Hornear a 180 °C durante 14-16 min (o 10 min en freidora de aire a 165 °C) hasta que cuajen."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortados por la mitad longitudinal.",
+        "9-11m": "Trozos blandos del tamaño de un garbanzo.",
+        "12m+": "Mini-muffin entero."
+      },
+      "safetyNotes": [
+        "Perfectos para hacer lote y congelar por unidades."
+      ]
+    },
+    {
+      "id": "des-tortitas-espinaca-huevo",
+      "title": "Tortitas verdes de espinaca, avena y huevo",
+      "shortTitle": "Tortitas de espinaca",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "name": "espinacas frescas",
+          "amount": 8,
+          "unit": "hoja",
+          "aisle": "fruteria",
+          "note": "bien lavadas"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Triturar las espinacas con el huevo, un chorrito de agua y la harina de avena.",
+        "Cuajar cucharadas en sartén tapada a fuego bajo 2-3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas de 2 cm.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Tortitas pequeñas enteras."
+      },
+      "safetyNotes": [
+        "Acompañar con fruta rica en vitamina C para absorber el hierro de la espinaca."
+      ]
+    },
+    {
+      "id": "des-tostada-hummus-tomate",
+      "title": "Tostada integral con hummus y tomate pelado",
+      "shortTitle": "Pan + hummus y tomate",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "gluten",
+        "sesamo"
+      ],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 5,
+      "ingredients": [
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "garbanzos cocidos",
+          "amount": 35,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavados"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado"
+        }
+      ],
+      "steps": [
+        "Tostar ligeramente el pan 100 % integral sin sal.",
+        "Untar capa fina de hummus suave sin sal y añadir tomate pelado rallado por encima."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones largos de 5-7 cm.",
+        "9-11m": "Tiras o dados pequeños.",
+        "12m+": "Tostada en cuartos."
+      }
+    },
+    {
+      "id": "des-gachas-mijo-mango",
+      "title": "Gachas suaves de avena con mango maduro",
+      "shortTitle": "Gachas con mango",
+      "category": "breakfast",
+      "cleanliness": "messy",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 7,
+      "ingredients": [
+        {
+          "name": "copos de avena suaves",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "mango",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro triturado"
+        },
+        {
+          "name": "vainilla natural sin alcohol",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer los copos de avena con 100 ml de agua (o leche materna/fórmula) 4 min removiendo.",
+        "Mezclar con el mango maduro chafado y una pizca de vainilla natural."
+      ],
+      "cutsByStage": {
+        "6-8m": "Ofrecer espesas en precuchara cargada.",
+        "9-11m": "En precuchara o bolitas templadas.",
+        "12m+": "En bol con cuchara infantil."
+      }
+    },
+    {
+      "id": "des-tortilla-francesa-tiras",
+      "title": "Tortilla francesa esponjosa con calabacín",
+      "shortTitle": "Tortilla con calabacín",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 6,
+      "ingredients": [
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y rallado fino"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pochar 1 min el calabacín pelado y rallado con unas gotas de AOVE.",
+        "Añadir huevo batido con 1 cda de agua y cuajar tapado al 100 % por ambos lados.",
+        "Cortar en tiras gruesas."
+      ],
+      "cutsByStage": {
+        "6-8m": "Tiras anchas y blandas de 5-7 cm.",
+        "9-11m": "Tiras cortas o dados tiernos.",
+        "12m+": "Tiras o media tortilla."
+      }
+    },
+    {
+      "id": "des-pan-pera-tahini",
+      "title": "Tostada integral con pera aplastada y tahini",
+      "shortTitle": "Pan + pera y tahini",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "gluten",
+        "sesamo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 4,
+      "ingredients": [
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "pera",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "madura aplastada"
+        },
+        {
+          "name": "tahini 100% sésamo sin sal",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa"
+        }
+      ],
+      "steps": [
+        "Tostar muy ligeramente el pan integral sin sal.",
+        "Untar una capa muy fina de tahini y cubrir con pera madura chafada con tenedor."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos.",
+        "9-11m": "Tiras o daditos blandos.",
+        "12m+": "Tostada en cuartos."
+      }
+    },
+    {
+      "id": "des-galletas-platano-coco",
+      "title": "Galletas blanditas de plátano, avena y coco",
+      "shortTitle": "Galletas de plátano",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "copos de avena suaves",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "coco rallado sin azúcar",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "despensa"
+        }
+      ],
+      "steps": [
+        "Chafar el plátano maduro y mezclar con los copos de avena suaves y el coco rallado.",
+        "Formar galletas planas y blanditas sobre papel de horno.",
+        "Hornear 12 min a 180 °C (deben quedar blandas al apretarlas con los dedos)."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato barrita alargada blanda.",
+        "9-11m": "Galleta pequeña entera o partida.",
+        "12m+": "Galleta entera."
+      }
+    },
+    {
+      "id": "des-tortitas-calabacin-avena",
+      "title": "Tortitas saladas de calabacín y avena",
+      "shortTitle": "Tortitas calabacín",
+      "category": "breakfast",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 12,
+      "ingredients": [
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Escurrir bien el calabacín rallado y mezclar con huevo, harina de avena y orégano.",
+        "Cuajar cucharadas en sartén tapada 3 min por lado hasta que estén hechas por dentro."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trozos blandos.",
+        "12m+": "Tortitas enteras."
+      }
+    },
+    {
+      "id": "mer-fresas-platano",
+      "title": "Fresas maduras laminadas y plátano",
+      "shortTitle": "Fresas y plátano",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "fresas",
+          "amount": 3,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduras"
+        },
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
+      ],
+      "steps": [
+        "Lavar y retirar el tallo de las fresas; cortar en cuartos o láminas gruesas.",
+        "Servir junto al plátano según la etapa."
+      ],
+      "cutsByStage": {
+        "6-8m": "Fresas grandes enteras aplastadas o partidas por la mitad + plátano chupa-chups.",
+        "9-11m": "Fresas en cuartos y daditos de plátano.",
+        "12m+": "Fresas laminadas y rodajas de plátano."
+      }
+    },
+    {
+      "id": "mer-papaya-avena",
+      "title": "Papaya madura en bastones o dados",
+      "shortTitle": "Papaya madura",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "papaya",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "madura, sin semillas"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales",
+          "note": "opcional para agarre"
+        }
+      ],
+      "steps": [
+        "Pelar y retirar todas las semillas de la papaya.",
+        "Cortar en bastones o dados (si resbala mucho, pasar por un poco de harina de avena)."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos rebozados.",
+        "9-11m": "Dados blandos tamaño garbanzo.",
+        "12m+": "Dados o gajos."
+      }
+    },
+    {
+      "id": "mer-melocoton-maduro",
+      "title": "Melocotón o nectarina muy madura pelada",
+      "shortTitle": "Melocotón pelado",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "melocotón o nectarina",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        }
+      ],
+      "steps": [
+        "Pelar y comprobar que cede al apretar con los dedos (si está firme, cocer 2 min al vapor).",
+        "Cortar en gajos o dados."
+      ],
+      "cutsByStage": {
+        "6-8m": "Gajos grandes blanditos.",
+        "9-11m": "Dados blandos sin piel.",
+        "12m+": "Gajos."
+      }
+    },
+    {
+      "id": "mer-calabaza-asada-canela",
+      "title": "Bastones de calabaza asada con canela",
+      "shortTitle": "Calabaza con canela",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 6,
+      "ingredients": [
+        {
+          "name": "calabaza",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "canela de Ceilán",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cortar la calabaza en bastones y cocinar 3-4 min al microondas tapada con 1 cda de agua y AOVE.",
+        "Espolvorear una pizca de canela de Ceilán."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos de 5-7 cm.",
+        "9-11m": "Bastones cortos o dados blandos.",
+        "12m+": "Bastones."
+      }
+    },
+    {
+      "id": "mer-tortita-platano-expres",
+      "title": "Tortita exprés de plátano y huevo (2 ingredientes)",
+      "shortTitle": "Tortita 2 ingredientes",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 5,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Chafar medio plátano maduro y batir con el huevo.",
+        "Cuajar en sartén tapada a fuego bajo 2 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en tiras gruesas.",
+        "9-11m": "Tiras cortas o trocitos.",
+        "12m+": "Tortita pequeña."
+      }
+    },
+    {
+      "id": "mer-pan-aguacate-chafado",
+      "title": "Bastones de pan integral con aguacate chafado",
+      "shortTitle": "Pan con aguacate",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "gluten"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "aguacate",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro"
+        }
+      ],
+      "steps": [
+        "Tostar ligeramente el pan 100 % integral sin sal.",
+        "Untar el aguacate maduro chafado con tenedor y cortar en bastones."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones largos.",
+        "9-11m": "Tiras o dados.",
+        "12m+": "Tostada partida."
+      }
+    },
+    {
+      "id": "mer-pera-crema-cacahuete",
+      "title": "Pera madura con capa fina de crema de cacahuete",
+      "shortTitle": "Pera + cacahuete",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "frutos_secos"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "pera",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "madura"
+        },
+        {
+          "name": "crema de almendra o cacahuete 100%",
+          "amount": 0.5,
+          "unit": "cdta",
+          "aisle": "despensa",
+          "note": "capa finísima"
+        }
+      ],
+      "steps": [
+        "Pelar y cortar la pera madura en gajos o dados.",
+        "Untar una capa muy fina de crema 100 % sin sal ni azúcar."
+      ],
+      "cutsByStage": {
+        "6-8m": "Gajos gruesos sin piel.",
+        "9-11m": "Dados blandos.",
+        "12m+": "Gajos."
+      },
+      "safetyNotes": [
+        "Untar siempre en capa finísima, nunca en pegotes."
+      ]
+    },
+    {
+      "id": "mer-bolitas-avena-platano",
+      "title": "Bolitas blandas de avena, plátano y almendra",
+      "shortTitle": "Bolitas de avena",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "frutos_secos"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 6,
+      "ingredients": [
+        {
+          "name": "plátano",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "muy maduro"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 3,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "almendra molida",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "despensa"
+        }
+      ],
+      "steps": [
+        "Chafar el plátano y mezclar con harina de avena y almendra molida hasta obtener una masa moldeable.",
+        "Formar bolitas blandas o bastoncitos y refrigerar 15 min."
+      ],
+      "cutsByStage": {
+        "6-8m": "Dar forma de bastón grueso.",
+        "9-11m": "Bolitas blandas ligeramente aplastadas.",
+        "12m+": "Bolitas enteras."
+      }
+    },
+    {
+      "id": "mer-melon-maduro",
+      "title": "Melón o sandía muy madura sin pepitas",
+      "shortTitle": "Melón / sandía",
+      "category": "snack",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 2,
+      "ingredients": [
+        {
+          "name": "melón o sandía",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "sin pepitas"
+        }
+      ],
+      "steps": [
+        "Retirar semillas y corteza dura.",
+        "Cortar en triángulos o tiras blandas según etapa."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastón/triángulo grueso blando.",
+        "9-11m": "Dados medianos sin semillas.",
+        "12m+": "Triángulos o dados."
+      }
+    },
+    {
+      "id": "cen-bastones-salmon-calabacin",
+      "title": "Bastones de salmón, calabacín y eneldo",
+      "shortTitle": "Bastones salmón/calabacín",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "pescado"
+      ],
+      "ironRich": false,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "salmón fresco",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo sin piel ni espinas"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "eneldo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Picar el salmón muy fino revisando 0 espinas con los dedos.",
+        "Mezclar con el calabacín rallado muy escurrido, harina de avena, AOVE y eneldo.",
+        "Formar bastones y cocinar en sartén tapada a fuego bajo 3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos de 5-7 cm.",
+        "9-11m": "Bastones cortos o trozos blandos.",
+        "12m+": "Bastones enteros."
+      },
+      "safetyNotes": [
+        "Revisar 0 espinas con las yemas de los dedos."
+      ]
+    },
+    {
+      "id": "cen-nuggets-pollo-brocoli",
+      "title": "Mini-nuggets caseros de pollo y brócoli",
+      "shortTitle": "Nuggets pollo/brócoli",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "brócoli",
+          "amount": 80,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocido al vapor y picado"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "ajo en polvo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer el brócoli al vapor y picar fino.",
+        "Mezclar con el pollo picado, harina de avena, ajo en polvo y un hilo de AOVE.",
+        "Formar medallones planos o bastones y cocinar tapados 3-4 min por lado hasta hacer al 100 %."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato bastón o nugget alargado.",
+        "9-11m": "Medallones partidos por la mitad.",
+        "12m+": "Nuggets caseros enteros."
+      },
+      "safetyNotes": [
+        "Cocinar completamente por dentro sin partes rosadas."
+      ]
+    },
+    {
+      "id": "cen-hamburguesas-lenteja-roja",
+      "title": "Mini-hamburguesas de lenteja roja y zanahoria",
+      "shortTitle": "Hamburguesas lenteja roja",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "lentejas rojas",
+          "amount": 80,
+          "unit": "g",
+          "aisle": "despensa"
+        },
+        {
+          "name": "zanahoria",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "rallada fina"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 2,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "comino molido",
+          "amount": 0.25,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Hervir las lentejas rojas 10-12 min y escurrirlas muy bien.",
+        "Mezclar con zanahoria rallada fina, harina de avena, comino y AOVE.",
+        "Formar mini-hamburguesas planas y dorar 2-3 min por lado en sartén tapada."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana entera o partida por la mitad.",
+        "9-11m": "Tiras o cuartos blandos.",
+        "12m+": "Hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Acompañar con verdura o fruta rica en vitamina C."
+      ]
+    },
+    {
+      "id": "cen-albondigas-ternera-calabaza",
+      "title": "Albóndigas planas de ternera, calabaza y tomillo",
+      "shortTitle": "Albóndigas de ternera",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 18,
+      "ingredients": [
+        {
+          "name": "aguja de ternera picada",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "calabaza",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida y chafada"
+        },
+        {
+          "name": "tomillo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar la ternera picada con la calabaza cocida chafada (aporta jugosidad) y tomillo.",
+        "Formar albóndigas aplanadas y cocinar en sartén tapada 3-4 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Formato bastón o albóndiga muy plana.",
+        "9-11m": "Partidas por la mitad o trocitos tiernos.",
+        "12m+": "Albóndigas planas enteras."
+      },
+      "safetyNotes": [
+        "Cocinar al 100 % por dentro."
+      ]
+    },
+    {
+      "id": "cen-bastones-bacalao-coliflor",
+      "title": "Bastones de bacalao desalado y coliflor",
+      "shortTitle": "Bastones bacalao/coliflor",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [
+        "pescado"
+      ],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 20,
+      "ingredients": [
+        {
+          "name": "bacalao fresco desalado",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "coliflor",
+          "amount": 100,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocida al vapor"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "perejil fresco",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocer la coliflor al vapor hasta ablandar y el bacalao los últimos 4 min.",
+        "Revisar 0 espinas, chafar con coliflor bien escurrida, harina de avena, perejil y AOVE.",
+        "Formar bastones y dorar 2 min por lado tapado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones firmes de 5-7 cm.",
+        "9-11m": "Bastones cortos o trozos blandos.",
+        "12m+": "Bastones enteros."
+      },
+      "safetyNotes": [
+        "Revisar 0 espinas antes de formar los bastones."
+      ]
+    },
+    {
+      "id": "cen-tortitas-brocoli-garbanzo",
+      "title": "Tortitas de brócoli y harina de garbanzo",
+      "shortTitle": "Tortitas brócoli/garbanzo",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "name": "harina de garbanzo",
+          "amount": 4,
+          "unit": "cda",
+          "aisle": "despensa"
+        },
+        {
+          "name": "brócoli",
+          "amount": 70,
+          "unit": "g",
+          "aisle": "fruteria",
+          "note": "cocido y picado fino"
+        },
+        {
+          "name": "comino molido",
+          "amount": 0.25,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cdta",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Batir la harina de garbanzo con media taza de agua, AOVE y comino hasta no tener grumos.",
+        "Mezclar con el brócoli picado y cuajar cucharadas en sartén tapada 3 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortadas en tiras gruesas.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Tortitas enteras."
+      }
+    },
+    {
+      "id": "cen-hamburguesas-garbanzo-espinaca",
+      "title": "Mini-hamburguesas de garbanzo y espinaca",
+      "shortTitle": "Hamburguesas de garbanzo",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "name": "garbanzos cocidos",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavados"
+        },
+        {
+          "name": "espinacas frescas",
+          "amount": 6,
+          "unit": "hoja",
+          "aisle": "fruteria",
+          "note": "salteadas y picadas"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Lavar muy bien los garbanzos de bote y triturar con espinacas salteadas, comino y AOVE.",
+        "Añadir harina de avena si necesita cuerpo, formar mini-hamburguesas y dorar 2 min por lado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana o partida en bastones.",
+        "9-11m": "Tiras o cuartos blandos.",
+        "12m+": "Mini-hamburguesa entera."
+      },
+      "safetyNotes": [
+        "Lavar muy bien las legumbres de bote para retirar la sal."
+      ]
+    },
+    {
+      "id": "cen-bastones-cerdo-manzana",
+      "title": "Bastones tiernos de cerdo, manzana y orégano",
+      "shortTitle": "Bastones cerdo/manzana",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 16,
+      "ingredients": [
+        {
+          "name": "solomillo de cerdo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "manzana",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelada y rallada fina"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Mezclar la carne picada con manzana rallada fina, orégano y AOVE.",
+        "Formar bastones y cocinar tapados en sartén 3-4 min por lado hasta hacer al 100 %."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos largos.",
+        "9-11m": "Bastones cortos o trozos blandos.",
+        "12m+": "Bastones enteros."
+      }
+    },
+    {
+      "id": "cen-tortitas-pollo-pimiento",
+      "title": "Tortitas de pollo picado, pimiento rojo y orégano",
+      "shortTitle": "Tortitas pollo/pimiento",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 16,
+      "ingredients": [
+        {
+          "name": "pollo picado",
+          "amount": 150,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia"
+        },
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "asado/cocido, pelado y picado"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pelar y picar muy fino el pimiento rojo tierno.",
+        "Mezclar con el pollo picado, orégano y AOVE; formar tortitas planas.",
+        "Cocinar en sartén tapada 3-4 min por lado hasta que estén hechas al 100 %."
+      ],
+      "cutsByStage": {
+        "6-8m": "Cortar en bastones o tiras gruesas.",
+        "9-11m": "Tiras cortas o dados tiernos.",
+        "12m+": "Tortita pequeña entera."
+      }
+    },
+    {
+      "id": "cen-hamburguesas-alubia-calabacin",
+      "title": "Hamburguesitas de alubia blanca, calabacín y comino",
+      "shortTitle": "Hamburguesas de alubia",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": true,
+      "dairyFree": true,
+      "allergens": [],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 15,
+      "ingredients": [
+        {
+          "name": "alubias blancas cocidas",
+          "amount": 120,
+          "unit": "g",
+          "aisle": "despensa",
+          "note": "muy lavadas"
+        },
+        {
+          "name": "calabacín",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado, rallado y escurrido"
+        },
+        {
+          "name": "harina de avena",
+          "amount": 1.5,
+          "unit": "cda",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "comino molido",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Chafar las alubias lavadas hasta romper todas las pieles.",
+        "Mezclar con calabacín rallado muy escurrido, harina de avena, comino y AOVE.",
+        "Formar mini-hamburguesas y dorar 2 min por lado tapado."
+      ],
+      "cutsByStage": {
+        "6-8m": "Hamburguesa plana o en bastones.",
+        "9-11m": "Tiras o trozos blandos.",
+        "12m+": "Hamburguesa entera."
+      }
+    },
+    {
+      "id": "cen-tortilla-patata-expres",
+      "title": "Cena exprés: Tortilla tierna de patata al microondas",
+      "shortTitle": "Tortilla de patata exprés",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "name": "patata",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pequeña en láminas finas"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 1,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocinar la patata en láminas finas con 1 cda de agua y AOVE tapada en el microondas 4 min.",
+        "Chafar ligeramente, mezclar con huevo batido y cuajar en sartén tapada al 100 % por ambos lados.",
+        "Cortar en tiras blandas."
+      ],
+      "cutsByStage": {
+        "6-8m": "Tiras gruesas de 5-7 cm.",
+        "9-11m": "Tiras cortas o dados blandos.",
+        "12m+": "Cuñas o tiras."
+      }
+    },
+    {
+      "id": "cen-tostada-huevo-aguacate",
+      "title": "Cena exprés: Bastones con huevo cuajado y aguacate",
+      "shortTitle": "Tostada huevo/aguacate",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "gluten",
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 8,
+      "ingredients": [
+        {
+          "name": "pan 100% integral sin sal",
+          "amount": 1,
+          "unit": "rebanada",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados",
+          "note": "cocido o revuelto 100%"
+        },
+        {
+          "name": "aguacate",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduro chafado"
+        }
+      ],
+      "steps": [
+        "Tostar ligeramente el pan 100 % integral sin sal.",
+        "Untar el aguacate chafado y colocar el huevo duro picado o revuelto bien cuajado encima."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos de pan con aguacate y huevo en trozos grandes.",
+        "9-11m": "Tiras o dados blandos para pinza.",
+        "12m+": "Tostada en cuartos."
+      }
+    },
+    {
+      "id": "cen-tortilla-tomate-oregano",
+      "title": "Cena exprés: Tortilla tierna de tomate pelado y orégano",
+      "shortTitle": "Tortilla tomate/orégano",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "huevo"
+      ],
+      "ironRich": true,
+      "vitC": true,
+      "prepMinutes": 6,
+      "ingredients": [
+        {
+          "name": "huevo",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "refrigerados"
+        },
+        {
+          "name": "tomate maduro",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado y picado fino"
+        },
+        {
+          "name": "orégano",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Saltear el tomate pelado y picado 1 min con AOVE y orégano.",
+        "Añadir el huevo batido y cuajar tapado al 100 % por ambos lados; cortar en tiras."
+      ],
+      "cutsByStage": {
+        "6-8m": "Tiras gruesas.",
+        "9-11m": "Tiras cortas o trozos.",
+        "12m+": "Tiras o cuñas."
+      }
+    },
+    {
+      "id": "cen-quesadilla-pollo-aguacate",
+      "title": "Cena exprés: Tortita rellena de pollo y aguacate",
+      "shortTitle": "Tortita pollo/aguacate",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "gluten"
+      ],
+      "ironRich": true,
+      "vitC": false,
+      "prepMinutes": 8,
+      "ingredients": [
+        {
+          "name": "tortilla de trigo o maíz sin sal",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "panaderia_cereales"
+        },
+        {
+          "name": "pollo picado",
+          "amount": 50,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "hecho en sartén"
+        },
+        {
+          "name": "aguacate",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "chafado"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocinar el pollo en sartén tapada hasta que esté 100 % hecho y desmigar.",
+        "Untar aguacate chafado en la tortilla, repartir el pollo, doblar y dorar 1 min por lado.",
+        "Cortar en tiras o triángulos blandos."
+      ],
+      "cutsByStage": {
+        "6-8m": "Tiras gruesas para agarre palmar.",
+        "9-11m": "Triángulos pequeños blandos.",
+        "12m+": "Triángulos o quesadilla partida."
+      }
+    },
+    {
+      "id": "cen-salmon-plancha-boniato",
+      "title": "Cena exprés: Salmón a la plancha tapado + boniato",
+      "shortTitle": "Salmón + boniato exprés",
+      "category": "dinner",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [
+        "pescado"
+      ],
+      "ironRich": false,
+      "vitC": true,
+      "prepMinutes": 9,
+      "ingredients": [
+        {
+          "name": "salmón fresco",
+          "amount": 60,
+          "unit": "g",
+          "aisle": "carniceria_pescaderia",
+          "note": "lomo limpio"
+        },
+        {
+          "name": "boniato",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria"
+        },
+        {
+          "name": "eneldo",
+          "amount": null,
+          "unit": "pizca",
+          "aisle": "especias_basicos",
+          "pantry": true
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Cocinar el boniato en bastones 3-4 min al microondas tapado con 1 cda de agua y AOVE.",
+        "Hacer el salmón a fuego medio-bajo con tapa 3-4 min hasta que esté 100 % hecho.",
+        "Revisar 0 espinas con los dedos y servir en lascas blandas."
+      ],
+      "cutsByStage": {
+        "6-8m": "Lascas grandes + bastones de boniato.",
+        "9-11m": "Lascas medianas y dados blandos.",
+        "12m+": "Trozos normales sin espinas."
+      }
+    },
+    {
+      "id": "side-calabacin-plancha",
+      "title": "Bastones de calabacín tierno",
+      "category": "side",
+      "sideType": "verdura",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "prepMinutes": 7,
+      "ingredients": [
+        {
+          "name": "calabacín",
+          "amount": 0.5,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "pelado"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Pelar el calabacín, cortar en bastones y hacer en sartén tapada hasta que quede muy tierno."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos largos.",
+        "9-11m": "Bastones cortos o dados blandos.",
+        "12m+": "Bastones o medias lunas."
+      }
+    },
+    {
+      "id": "side-zanahoria-vapor",
+      "title": "Bastones de zanahoria al vapor",
+      "category": "side",
+      "sideType": "verdura",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "prepMinutes": 10,
+      "ingredients": [
+        {
+          "name": "zanahoria",
+          "amount": 1,
+          "unit": "ud",
+          "aisle": "fruteria"
+        }
+      ],
+      "steps": [
+        "Cocer al vapor hasta que se aplaste sin esfuerzo entre los dedos índice y pulgar."
+      ],
+      "cutsByStage": {
+        "6-8m": "Bastones gruesos muy blandos.",
+        "9-11m": "Trozos pequeños muy tiernos.",
+        "12m+": "Bastones o rodajas blandas."
+      }
+    },
+    {
+      "id": "side-fresas-laminadas",
+      "title": "Fresas maduras",
+      "category": "side",
+      "sideType": "fruta",
+      "cleanliness": "clean",
+      "batchFriendly": false,
+      "freezable": false,
+      "dairyFree": true,
+      "express": true,
+      "allergens": [],
+      "vitC": true,
+      "prepMinutes": 2,
+      "ingredients": [
+        {
+          "name": "fresas",
+          "amount": 3,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "maduras"
+        }
+      ],
+      "steps": [
+        "Lavar, quitar el tallo y cortar según etapa."
+      ],
+      "cutsByStage": {
+        "6-8m": "Grandes enteras aplastadas o partidas por la mitad.",
+        "9-11m": "En cuartos o trocitos.",
+        "12m+": "Laminadas."
+      }
+    },
+    {
+      "id": "side-pimiento-rojo-asado",
+      "title": "Tiras de pimiento rojo asado sin piel",
+      "category": "side",
+      "sideType": "verdura",
+      "cleanliness": "clean",
+      "batchFriendly": true,
+      "freezable": false,
+      "dairyFree": true,
+      "allergens": [],
+      "vitC": true,
+      "prepMinutes": 12,
+      "ingredients": [
+        {
+          "name": "pimiento rojo",
+          "amount": 0.25,
+          "unit": "ud",
+          "aisle": "fruteria",
+          "note": "sin piel"
+        },
+        {
+          "name": "aceite de oliva virgen extra",
+          "amount": 0.5,
+          "unit": "cda",
+          "aisle": "especias_basicos",
+          "pantry": true
+        }
+      ],
+      "steps": [
+        "Asar o cocinar tapado con agua y AOVE hasta ablandar, y retirar toda la piel."
+      ],
+      "cutsByStage": {
+        "6-8m": "Tiras anchas sin piel.",
+        "9-11m": "Tiras cortas o dados sin piel.",
+        "12m+": "Tiras blandas."
       }
     }
   ]
